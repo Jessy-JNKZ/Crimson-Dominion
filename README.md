@@ -1,60 +1,145 @@
-# Crimson Dominion
+<p align="center">
+  <img src="marketing/itch_page/img/logo.png" alt="Crimson Dominion logo" width="160">
+</p>
 
-*Un empire vampirique ne se bâtit pas au grand jour. Levez un Trône, corrompez la terre alentour, et régnez — une nuit après l'autre.*
+<h1 align="center">Crimson Dominion</h1>
 
-Crimson Dominion est un **empire-builder isométrique** au thème vampirique, développé avec **Godot 4.7.2** en GDScript.
+<p align="center">
+  <em>A vampire empire is not built in broad daylight.<br>
+  Raise a Throne, corrupt the land around it, and rule — one night at a time.</em>
+</p>
 
-> **Version 1.0 — édition finale.** Le développement du jeu est terminé. Le code est publié en open source sous licence MIT : servez-vous-en librement pour apprendre, modifier ou bâtir votre propre projet.
+<p align="center">
+  🇬🇧 English · <a href="README.fr.md">🇫🇷 Français</a>
+</p>
 
-## Le jeu
+<p align="center">
+  <img src="https://img.shields.io/badge/Godot-4.7.2-478cbf?logo=godotengine&logoColor=white" alt="Godot 4.7.2">
+  <img src="https://img.shields.io/badge/version-1.0%20final-8b0a1a" alt="Version 1.0 final">
+  <img src="https://img.shields.io/badge/license-MIT-d4a24c" alt="MIT license">
+  <img src="https://img.shields.io/badge/platform-Windows-555" alt="Windows">
+</p>
 
-- **Empire** : construisez puits de sang, cryptes et sanctuaires autour d'un Trône à quatre rangs, à travers six Âges et un arbre technologique de 37 savoirs.
-- **Cycle jour/nuit** en temps réel : −25 % de production et de dégâts sous le soleil, +50 % sous la lune.
-- **Carte du monde** générée par graine : gisements, campements ennemis à piller, et un Roi Démon à abattre.
-- **Assauts commandés** : approche, engagement, moment décisif. Les manœuvres proposées dépendent des classes d'unités engagées (Légère, Lourde, Distance).
-- **Météo** (ensoleillé, pluie, orage, brouillard) partagée entre la carte et les batailles.
-- **Douze unités**, évolution des Thralls, Guilde à contrats, défenses automatiques, quatre emplacements de sauvegarde.
+<p align="center">
+  <img src="marketing/itch_page/img/frame_00.png" alt="Crimson Dominion key art" width="100%">
+</p>
 
-## Jouer
+Crimson Dominion is an **isometric vampire empire-builder** made with **Godot 4.7.2** in GDScript.
 
-La version Windows prête à jouer est disponible dans l'onglet **Releases** de ce dépôt.
+> **Version 1.0 — Final Edition.** Development of the game is over. The source code is released under the MIT license: feel free to use it to learn, modify it, or build your own project on top of it.
 
-## Ouvrir le projet
+---
 
-1. Téléchargez **Godot 4.7.2 (standard)** sur [godotengine.org](https://godotengine.org/download/archive/). Les exécutables du moteur ne sont pas inclus dans ce dépôt.
-2. Clonez ce dépôt, puis ouvrez `project.godot` depuis le gestionnaire de projets de Godot.
-3. Le premier import des assets prend quelques minutes (le dossier `.godot/` est régénéré automatiquement).
-4. Lancez le jeu avec **F5**.
+## ▶️ Play
 
-Pour exporter : **Projet → Exporter**, préréglage « Windows Desktop » (nécessite les modèles d'export 4.7.2).
+A ready-to-play Windows build is available in the **[Releases](../../releases)** tab.
 
-## Organisation du dépôt
+> 🌐 The game is written in **French**. An English option exists in the settings, but the translation is **partial**: many texts, including battle narration, remain in French.
 
-| Dossier | Contenu |
+---
+
+## ✠ The game
+
+### An empire that grows stone by stone
+
+The Throne sets the pace: each of its four tiers opens a new Age, from Stone to Primordial Relics, and unlocks matching buildings. Every construction pushes the vampiric ground further out around your capital.
+
+<table>
+  <tr>
+    <td align="center"><img src="marketing/itch_page/img/thronelv4.png" width="240"><br><b>The Throne</b><br><sub>4 tiers · 6 Ages · 37 technologies</sub></td>
+    <td align="center"><img src="marketing/itch_page/img/bastion_de_fer.png" width="240"><br><b>Automatic defenses</b><br><sub>Walls, towers and bastions guard your land</sub></td>
+    <td align="center"><img src="marketing/itch_page/img/guild.png" width="240"><br><b>The Guild</b><br><sub>New contracts every in-game day</sub></td>
+  </tr>
+</table>
+
+### Daylight weakens you. The night is yours.
+
+The day/night cycle runs in real time and applies to all production and combat: **−25% under the sun, +50% under the moon**. Attacking at dusk or waiting for full night is a real tactical choice.
+
+### Take command of your assaults
+
+Beyond your walls lies a seeded world map: resource deposits, enemy camps to raid, and a **Demon King** watching from the horizon. When your troop reaches a camp, let the Commander fight for you, or **lead the battle yourself**.
+
+<p align="center">
+  <img src="docs/images/battle_storm.jpg" alt="Assault minigame during a storm" width="100%">
+  <br><sub>An assault under a storm: the weather on the world map carries into the battle.</sub>
+</p>
+
+- **Approach, engagement, decisive moment**: each round brings a situation and a set of maneuvers.
+- **Orders depend on your troop**: no ranged volleys without ranged units, no shield wall without heavy units. The more units of the right class you bring, the better your odds.
+- **Weather matters**: sun, rain, storm and fog change on the world map, and the weather at the time of the assault is the weather of the battle.
+- **Every outcome is told**: the game describes what happened, from the mud that slowed your flank to the volley that broke their line.
+
+### Your court of night creatures
+
+Twelve units in three classes: **Light** (fast, made to harass and flank), **Heavy** (sturdy, made to hold and break through) and **Ranged** (fragile but deadly from afar).
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/images/units/loup_garou.png" width="150"><br><b>Werewolf</b><br><sub>Light</sub></td>
+    <td align="center"><img src="assets/images/units/dread_progenitor.png" width="150"><br><b>Dread Progenitor</b><br><sub>Heavy</sub></td>
+    <td align="center"><img src="assets/images/units/nightwing.png" width="150"><br><b>Nightwing</b><br><sub>Ranged</sub></td>
+    <td align="center"><img src="docs/images/unit_sheet.png" width="300"><br><sub>Click any portrait to open its full sheet</sub></td>
+  </tr>
+</table>
+
+### Your servants can evolve
+
+Assign a Thrall to the Arena long enough, offer it the right Blood, and it comes out no longer quite human.
+
+<p align="center">
+  <img src="assets/images/units/thrall.png" width="120">
+  &nbsp;➜&nbsp;
+  <img src="assets/images/units/thrall_ascendant.png" width="120">
+  &nbsp;➜&nbsp;
+  <img src="assets/images/units/thrall_lord.png" width="120">
+  <br><sub>Thrall ➜ Ascendant Thrall ➜ Thrall Lord</sub>
+</p>
+
+---
+
+## 🛠️ Open the project
+
+1. Download **Godot 4.7.2 (standard)** from [godotengine.org](https://godotengine.org/download/archive/). The engine executables are not included in this repository.
+2. Clone this repository, then open `project.godot` from the Godot project manager.
+3. The first asset import takes a few minutes (the `.godot/` folder is regenerated automatically).
+4. Press **F5** to run the game.
+
+To export: **Project → Export**, "Windows Desktop" preset (requires the 4.7.2 export templates).
+
+### Repository layout
+
+| Folder | Content |
 |---|---|
-| `scripts/autoload/` | Singletons globaux : ressources, armée, technologies, temps, météo, sauvegarde… |
-| `scripts/core/` | Données et logique pure : bâtiments, unités, combat, scénarios tactiques |
-| `scripts/empire/`, `scripts/world/` | Vue Empire et carte du monde |
-| `scripts/ui/` | Interface construite en code (HUD, mini-jeu d'assaut, fiches d'unité…) |
-| `scripts/dev/` | Outils de test, dont le smoke test (`scenes/dev_smoke_test.tscn`) |
-| `data/` | Bâtiments, unités, technologies, quêtes (ressources `.tres`) |
-| `assets/`, `audio/` | Images, polices, musiques et sons du jeu |
-| `docs/` | Notes de conception, d'équilibrage et de débogage |
-| `marketing/` | Page itch.io |
-| `pour_claude/`, `assetpourclaude/`, `musiques_a_tester/` | Fichiers de travail et références (non utilisés par le jeu) |
+| `scripts/autoload/` | Global singletons: resources, army, tech, time, weather, saves… |
+| `scripts/core/` | Data and pure logic: buildings, units, combat, tactical scenarios |
+| `scripts/empire/`, `scripts/world/` | Empire view and world map |
+| `scripts/ui/` | UI built in code (HUD, assault minigame, unit sheets…) |
+| `scripts/dev/` | Test tools, including the smoke test (`scenes/dev_smoke_test.tscn`) |
+| `data/` | Buildings, units, technologies, quests (`.tres` resources) |
+| `assets/`, `audio/` | Game images, fonts, music and sounds |
+| `docs/` | Design, balancing and debugging notes (in French) |
+| `marketing/` | itch.io page |
+| `pour_claude/`, `assetpourclaude/`, `musiques_a_tester/` | Work files and references (not used by the game) |
 
-## Tests
+> The code, comments and docs are written in **French**.
 
-Le smoke test vérifie la logique de jeu sans interface :
+### Tests
+
+The smoke test checks the game logic without any UI:
 
 ```bash
 Godot_v4.7.2-stable_win64_console.exe --headless --path . scenes/dev_smoke_test.tscn
 ```
 
-Il affiche `SMOKE TEST OK` si tout passe.
+It prints `SMOKE TEST OK` when everything passes.
 
-## Crédits et licences
+---
 
-- **Code et contenu original** : Jessy-JNKZ, sous licence [MIT](LICENSE).
-- **Musiques et ambiances** : CC0 / domaine public (opengameart.org). Auteurs dans [`audio/music/CREDITS_MUSIC.txt`](audio/music/CREDITS_MUSIC.txt).
-- **Effets sonores** : packs de [Kenney](https://kenney.nl), CC0. Voir [`audio/sfx/LICENSE_KENNEY.txt`](audio/sfx/LICENSE_KENNEY.txt).
+## 📜 Credits and licenses
+
+- **Code and original content**: Jessy-JNKZ, under the [MIT license](LICENSE).
+- **Music and ambience**: CC0 / public domain (opengameart.org). Authors listed in [`audio/music/CREDITS_MUSIC.txt`](audio/music/CREDITS_MUSIC.txt).
+- **Sound effects**: [Kenney](https://kenney.nl) packs, CC0. See [`audio/sfx/LICENSE_KENNEY.txt`](audio/sfx/LICENSE_KENNEY.txt).
+
+<p align="center"><em>Thank you to everyone who played, tested and reported bugs. The Throne awaits.</em></p>
