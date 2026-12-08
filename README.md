@@ -44,11 +44,27 @@ A ready-to-play Windows build is available in the **[Releases](../../releases)**
 
 The Throne sets the pace: each of its four tiers opens a new Age, from Stone to Primordial Relics, and unlocks matching buildings. Every construction pushes the vampiric ground further out around your capital.
 
+<p align="center">
+  <img src="docs/images/empire.jpg" alt="A developed vampire kingdom behind its bone walls" width="100%">
+  <br><sub>A tier-3 Throne kingdom behind its bone walls.</sub>
+</p>
+
 <table>
   <tr>
     <td align="center"><img src="marketing/itch_page/img/thronelv4.png" width="240"><br><b>The Throne</b><br><sub>4 tiers · 6 Ages · 37 technologies</sub></td>
     <td align="center"><img src="marketing/itch_page/img/bastion_de_fer.png" width="240"><br><b>Automatic defenses</b><br><sub>Walls, towers and bastions guard your land</sub></td>
     <td align="center"><img src="marketing/itch_page/img/guild.png" width="240"><br><b>The Guild</b><br><sub>New contracts every in-game day</sub></td>
+  </tr>
+</table>
+
+### Everything at hand
+
+Every building opens its own panel: staff to assign, units to train, upgrades to launch. The technology tree drives your progress from one Age to the next.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/empire_building_panel.jpg" alt="Building panel"><br><sub>A building panel: what it produces and its training queue</sub></td>
+    <td align="center"><img src="docs/images/tech_tree.jpg" alt="Technology tree"><br><sub>The technology tree</sub></td>
   </tr>
 </table>
 
@@ -58,7 +74,21 @@ The day/night cycle runs in real time and applies to all production and combat: 
 
 ### Take command of your assaults
 
-Beyond your walls lies a seeded world map: resource deposits, enemy camps to raid, and a **Demon King** watching from the horizon. When your troop reaches a camp, let the Commander fight for you, or **lead the battle yourself**.
+Beyond your walls lies a seeded world map: resource deposits, enemy camps to raid, and a **Demon King** watching from the horizon.
+
+<p align="center">
+  <img src="docs/images/world_map.jpg" alt="World map" width="100%">
+  <br><sub>The world map: forests, deposits, rival camps, and your Throne at the center.</sub>
+</p>
+
+Select a camp to see what it guards, then compose your troop. The number of units you can send grows with your Throne, from ten to twenty-five.
+
+<p align="center">
+  <img src="docs/images/world_map_camp.jpg" alt="Composing a troop against a camp" width="100%">
+  <br><sub>An undead camp selected: its power, its loot, and the troop composer.</sub>
+</p>
+
+When your troop reaches a camp, let the Commander fight for you, or **lead the battle yourself**.
 
 <p align="center">
   <img src="docs/images/battle_storm.jpg" alt="Assault minigame during a storm" width="100%">

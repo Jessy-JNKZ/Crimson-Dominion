@@ -42,11 +42,27 @@ La version Windows prête à jouer est disponible dans l'onglet **[Releases](../
 
 Le Trône donne le rythme : chacun de ses quatre niveaux ouvre un nouvel Âge, de la Pierre aux Reliques Primordiales, et débloque les bâtiments qui vont avec. Chaque construction repousse un peu plus le sol vampirique autour de votre capitale.
 
+<p align="center">
+  <img src="docs/images/empire.jpg" alt="Un royaume vampirique développé derrière ses remparts d'os" width="100%">
+  <br><sub>Un royaume au Trône de rang 3, derrière ses remparts d'os.</sub>
+</p>
+
 <table>
   <tr>
     <td align="center"><img src="marketing/itch_page/img/thronelv4.png" width="240"><br><b>Le Trône</b><br><sub>4 rangs · 6 Âges · 37 technologies</sub></td>
     <td align="center"><img src="marketing/itch_page/img/bastion_de_fer.png" width="240"><br><b>Défenses automatiques</b><br><sub>Murs, tours et bastions gardent votre domaine</sub></td>
     <td align="center"><img src="marketing/itch_page/img/guild.png" width="240"><br><b>La Guilde</b><br><sub>De nouveaux contrats chaque jour</sub></td>
+  </tr>
+</table>
+
+### Tout est à portée de main
+
+Chaque bâtiment ouvre son propre panneau : serviteurs à assigner, unités à former, améliorations à lancer. L'arbre technologique guide votre progression d'un Âge à l'autre.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/empire_building_panel.jpg" alt="Panneau de bâtiment"><br><sub>Le panneau d'un bâtiment : ce qu'il produit et sa file d'entraînement</sub></td>
+    <td align="center"><img src="docs/images/tech_tree.jpg" alt="Arbre technologique"><br><sub>L'arbre technologique</sub></td>
   </tr>
 </table>
 
@@ -56,7 +72,21 @@ Le cycle jour/nuit tourne en temps réel et s'applique à toute production et to
 
 ### Prenez le commandement de vos assauts
 
-Au-delà de vos murs s'étend une carte du monde générée par graine : gisements, campements ennemis à piller, et un **Roi Démon** qui observe votre ascension depuis l'horizon. Quand votre troupe atteint un campement, laissez le Commandant mener la bataille, ou **prenez vous-même les rênes**.
+Au-delà de vos murs s'étend une carte du monde générée par graine : gisements, campements ennemis à piller, et un **Roi Démon** qui observe votre ascension depuis l'horizon.
+
+<p align="center">
+  <img src="docs/images/world_map.jpg" alt="Carte du monde" width="100%">
+  <br><sub>La carte du monde : forêts, gisements, campements rivaux, et votre Trône au centre.</sub>
+</p>
+
+Sélectionnez un campement pour voir ce qu'il garde, puis composez votre troupe. Le nombre d'unités envoyées grandit avec votre Trône, de dix à vingt-cinq.
+
+<p align="center">
+  <img src="docs/images/world_map_camp.jpg" alt="Composition d'une troupe contre un campement" width="100%">
+  <br><sub>Un campement de morts-vivants sélectionné : sa puissance, son butin et la composition de la troupe.</sub>
+</p>
+
+Quand votre troupe atteint un campement, laissez le Commandant mener la bataille, ou **prenez vous-même les rênes**.
 
 <p align="center">
   <img src="docs/images/battle_storm.jpg" alt="Mini-jeu d'assaut sous l'orage" width="100%">
