@@ -79,9 +79,13 @@ Twelve units in three classes: **Light** (fast, made to harass and flank), **Hea
     <td align="center"><img src="assets/images/units/loup_garou.png" width="150"><br><b>Werewolf</b><br><sub>Light</sub></td>
     <td align="center"><img src="assets/images/units/dread_progenitor.png" width="150"><br><b>Dread Progenitor</b><br><sub>Heavy</sub></td>
     <td align="center"><img src="assets/images/units/nightwing.png" width="150"><br><b>Nightwing</b><br><sub>Ranged</sub></td>
-    <td align="center"><img src="docs/images/unit_sheet.png" width="300"><br><sub>Click any portrait to open its full sheet</sub></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/images/unit_sheet.png" alt="Unit sheet" width="420">
+  <br><sub>Click any unit portrait to open its full sheet: stats, cost, class and troop synergies.</sub>
+</p>
 
 ### Your servants can evolve
 

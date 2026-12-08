@@ -77,9 +77,13 @@ Douze unités réparties en trois classes : **Légères** (rapides, faites pour 
     <td align="center"><img src="assets/images/units/loup_garou.png" width="150"><br><b>Loup-Garou</b><br><sub>Légère</sub></td>
     <td align="center"><img src="assets/images/units/dread_progenitor.png" width="150"><br><b>Progéniteur Redouté</b><br><sub>Lourde</sub></td>
     <td align="center"><img src="assets/images/units/nightwing.png" width="150"><br><b>Ailenoire</b><br><sub>Distance</sub></td>
-    <td align="center"><img src="docs/images/unit_sheet.png" width="300"><br><sub>Un clic sur un portrait ouvre sa fiche complète</sub></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="docs/images/unit_sheet.png" alt="Fiche d'unité" width="420">
+  <br><sub>Un clic sur le portrait d'une unité ouvre sa fiche complète : statistiques, coût, classe et synergies de troupe.</sub>
+</p>
 
 ### Vos serviteurs peuvent évoluer
 
