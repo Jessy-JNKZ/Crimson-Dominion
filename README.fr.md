@@ -1,28 +1,29 @@
-<p align="center">
-  <img src="marketing/itch_page/img/logo.png" alt="Logo de Crimson Dominion" width="160">
-</p>
+<div align="center">
 
-<h1 align="center">Crimson Dominion</h1>
+<img src="marketing/itch_page/img/logo.png" alt="Logo de Crimson Dominion" width="130" />
 
-<p align="center">
-  <em>Un empire vampirique ne se bâtit pas au grand jour.<br>
-  Levez un Trône, corrompez la terre alentour, et régnez — une nuit après l'autre.</em>
-</p>
+# Crimson Dominion
 
-<p align="center">
-  <a href="README.md">🇬🇧 English</a> · 🇫🇷 Français
-</p>
+**Empire-builder isométrique vampirique : levez un Trône, corrompez la terre alentour, et régnez — une nuit après l'autre.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Godot-4.7.2-478cbf?logo=godotengine&logoColor=white" alt="Godot 4.7.2">
-  <img src="https://img.shields.io/badge/version-1.0%20finale-8b0a1a" alt="Version 1.0 finale">
-  <img src="https://img.shields.io/badge/licence-MIT-d4a24c" alt="Licence MIT">
-  <img src="https://img.shields.io/badge/plateforme-Windows-555" alt="Windows">
-</p>
+[![Release](https://img.shields.io/github/v/release/Jessy-JNKZ/Crimson-Dominion?style=for-the-badge&color=C8102E&labelColor=11151C&label=Release)](https://github.com/Jessy-JNKZ/Crimson-Dominion/releases/latest)
+[![Plateforme](https://img.shields.io/badge/Plateforme-Windows-29B6F6?style=for-the-badge&labelColor=11151C&logo=windows&logoColor=white)](https://github.com/Jessy-JNKZ/Crimson-Dominion)
+[![Godot](https://img.shields.io/badge/Godot-4.7.2-478CBF?style=for-the-badge&labelColor=11151C&logo=godotengine&logoColor=white)](https://godotengine.org/)
+[![Licence](https://img.shields.io/github/license/Jessy-JNKZ/Crimson-Dominion?style=for-the-badge&color=A820FF&labelColor=11151C&label=Licence)](LICENSE)
 
-<p align="center">
-  <img src="marketing/itch_page/img/frame_00.png" alt="Illustration de Crimson Dominion" width="100%">
-</p>
+[🇬🇧 English](README.md) • 🇫🇷 **Français** • [📥 Télécharger (.exe)](https://github.com/Jessy-JNKZ/Crimson-Dominion/releases/latest) • [🎮 itch.io](https://daryziel.itch.io/crimson-dominion)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="marketing/itch_page/img/frame_00.png" alt="Illustration de Crimson Dominion" width="820" />
+</div>
+
+---
+
+*Un empire vampirique ne se bâtit pas au grand jour.*
 
 Crimson Dominion est un **empire-builder isométrique** au thème vampirique, développé avec **Godot 4.7.2** en GDScript.
 
@@ -173,3 +174,11 @@ Il affiche `SMOKE TEST OK` si tout passe.
 - **Effets sonores** : packs de [Kenney](https://kenney.nl), CC0. Voir [`audio/sfx/LICENSE_KENNEY.txt`](audio/sfx/LICENSE_KENNEY.txt).
 
 <p align="center"><em>Merci à toutes celles et ceux qui ont joué, testé et signalé des bugs. Le Trône vous attend.</em></p>
+
+---
+
+## 👤 Auteur
+
+Développé par **Jessy JONKISZ**
+- GitHub : [@Jessy-JNKZ](https://github.com/Jessy-JNKZ)
+- X (Twitter) : [@JNKZJessy](https://x.com/JNKZJessy)
