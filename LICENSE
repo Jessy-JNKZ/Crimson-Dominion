@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party assets keep their own licenses:
-
-- Music and ambience tracks (audio/music, audio/ambience, musiques_a_tester):
-  CC0 / public domain, from opengameart.org — see audio/music/CREDITS_MUSIC.txt
-  and musiques_a_tester/LISTE.txt for authors.
-- Sound effects (audio/sfx/ui, audio/sfx/impact, audio/sfx/rpg): Kenney packs,
-  CC0 — see audio/sfx/LICENSE_KENNEY.txt.
