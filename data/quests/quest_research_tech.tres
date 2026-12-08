@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_research_tech"
+title = "Le Savoir du Dominion"
+summary = "Ouvrez l'Arbre des Technologies et recherchez-en une avec le point de Technologie gagné auprès de la Guilde."
+dialogue_id = "dlg_research_tech_intro"
+trigger_throne_level = 1
+requires_flag = "guild_contract_done"
+requires_flag_absent = ""

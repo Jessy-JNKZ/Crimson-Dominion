@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "scierie"
+display_name = "Scierie"
+description = "Débite le bois brut en planches solides, prêtes à bâtir. Consomme du Bois pour produire de la Planche. Nv.3 (Âge de l'Argent et de l'Or) : peut aussi raffiner des Planches en Bois renforcé, à la demande."
+size = Vector2i(4, 4)
+color = Color(0.45, 0.3, 0.15, 1)
+icon_text = "Sc"
+sprite_path = "res://assets/images/buildings/scierielv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/scierielv1.png", "res://assets/images/buildings/scierielv2.png"])
+unlock_tech = "menuiserie"
+produces_resource = "plank"
+consumes_resources = {
+"wood": 2.0
+}
+manual_production = true
+max_servants = 4
+secondary_produces_resource = "reinforced_wood"
+secondary_consumes_resource = "plank"
+secondary_unlock_level = 3
+level_costs = Array[Dictionary]([{
+"stone": 100,
+"wood": 200
+}, {
+"stone": 300,
+"wood": 500
+}, {
+"stone": 600,
+"wood": 900
+}])
+level_build_seconds = Array[float]([55.0, 95.0, 170.0])
+level_hp = Array[int]([180, 260, 340])
+level_production_per_min = Array[float]([20.0, 40.0, 55.0])
+level_required_age = Array[int]([-1, 4, 4])

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_first_thralls"
+title = "Les Premiers Thralls"
+summary = "Ordonnez l'exhumation d'un thrall dans la Crypte — mais gardez un œil sur votre Population : la dépasser fait chuter l'Humeur, et avec elle la production de tout le Dominion."
+dialogue_id = "dlg_first_thralls_intro"
+trigger_throne_level = 1
+requires_flag = "crypt_done"
+requires_flag_absent = ""

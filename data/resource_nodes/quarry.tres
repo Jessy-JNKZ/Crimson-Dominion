@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quarry"
+display_name = "Carrière"
+description = "Un affleurement rocheux qu'il suffit de tailler pour en extraire de la pierre."
+resource_id = "stone"
+color = Color(0.42, 0.42, 0.45, 1)
+icon_text = "Q"
+size = Vector2i(2, 2)
+base_amount = 500
+gather_rate_per_servant = 8.0
+allowed_unit_ids = ["thrall"]
+sprite_paths = ["res://assets/images/world_map/quarry_1.png", "res://assets/images/world_map/quarry_2.png"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_banshee_gouffre"
+npc_name = "La pleureuse du gouffre"
+npc_portrait = "res://assets/images/guild_npcs/banshee_gouffre.png"
+title = "Un chœur pour le gouffre"
+summary = "La pleureuse affirme qu'une voix, au fond du gouffre, répond à la sienne avec trois secondes d'avance."
+dialogue_id = "dlg_guild_advanced_guild_adv_banshee_gouffre"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "unit", "id": "banshee", "amount": 1 }, { "type": "resource", "id": "bone_dust", "amount": 70 }])
+dialogue_intro = "La pleureuse affirme qu'une voix, au fond du gouffre, répond à la sienne avec trois secondes d'avance."
+dialogue_offer = "Confiez-moi une Banshee et une poignée de poussière d'ossements. Je veux savoir si l'écho connaît aussi ses regrets."
+dialogue_reward = "Vous avez tenu parole. Un chœur pour le gouffre restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "charrue_osseuse"
+display_name = "Charrue Osseuse"
+description = "Des socs taillés dans l'os fendent la terre plus profondément : toute votre production augmente."
+icon_text = "③"
+color = Color(0.6, 0.5, 0.35, 1)
+cost = {"tech_point": 1}
+prerequisites = ["metallurgie_precoce"]
+unlocks_building = ""
+passive_type = "production_mult"
+passive_value = 0.12
+tier = 7
+branch = -3

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_gold_warden_relic"
+npc_name = "Le gardien doré Ossian"
+npc_portrait = "res://assets/images/guild_npcs/gold_warden_relic.png"
+title = "L'éclat qu'on ne peut voler"
+summary = "Ossian garde une relique qui disparaît chaque fois qu'on ferme les yeux."
+dialogue_id = "dlg_guild_advanced_guild_adv_gold_warden_relic"
+min_age = 4
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "unit", "id": "gold_warden", "amount": 1 }, { "type": "resource", "id": "gold_ore", "amount": 16 }])
+dialogue_intro = "Ossian garde une relique qui disparaît chaque fois qu'on ferme les yeux."
+dialogue_offer = "Confiez-moi un Gardien Doré et de l'or. Deux gardes valent mieux qu'un clignement."
+dialogue_reward = "Vous avez tenu parole. L'éclat qu'on ne peut voler restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

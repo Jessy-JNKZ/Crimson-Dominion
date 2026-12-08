@@ -1,0 +1,14 @@
+Musiques et ambiances (toutes CC0 / domaine public, source : opengameart.org) :
+battle_assault_a  : "Battle Theme A" - cynicmusic (cynicmusic.com, pixelsphere.org)
+battle_assault_b  : "Battle Theme B for RPG" - cynicmusic
+battle_assault_c  : "Determined Pursuit" - Emma_MA
+battle_raid_a     : "Evil Approach" - nene
+battle_raid_b     : "Laments of the War" - Cethiel
+battle_demon_king : "Epic Boss Battle [Seamlessly Looping]" - Juhani Junkala
+jingle_victory    : "Victory Theme for RPG" - cynicmusic (fondu de fin ajouté)
+jingle_defeat     : extrait de "Laments of the War" - Cethiel
+ending            : "New Sunrise" - nene (ancien morceau de fin, conservé)
+le_dominion_des_cendres : morceau fourni par le créateur du jeu pour la cinématique et les crédits de fin
+ambience/storm    : "Dark Rainy Night" - kindland
+ambience/forest   : "Forest Ambience" - TinyWorlds
+ambience/tombs    : "Forgotten Tombs" - kindland

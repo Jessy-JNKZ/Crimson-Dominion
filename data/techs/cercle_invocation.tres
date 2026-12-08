@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "cercle_invocation"
+display_name = "Cercle d'Invocation"
+description = "Le Mithril, l'Obsidienne ou l'Adamantine, une fois son ouvraison percée, permet de tracer le Cercle d'Invocation — où les créatures les plus puissantes du domaine peuvent être appelées."
+icon_text = "†"
+color = Color(0.3, 0.1, 0.14, 1)
+cost = {"tech_point": 6}
+prerequisites = ["tech_mithril_working|tech_obsidian_working|tech_adamantine_working", "tech_gold_ward", "tech_silver_ward"]
+unlocks_building = "summoning_ritual"
+passive_type = ""
+passive_value = 0.0
+tier = 10
+branch = 1

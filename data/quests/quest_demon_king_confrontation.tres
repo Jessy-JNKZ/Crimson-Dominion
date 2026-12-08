@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_demon_king_confrontation"
+title = "La Chute du Roi Démon"
+summary = "Vous avez atteint les limites du savoir de ce monde. Le Roi Démon attend votre réponse à sa déclaration de guerre — il est temps de marcher sur son trône."
+dialogue_id = "dlg_demon_king_confrontation"
+trigger_throne_level = 1
+requires_flag = "demon_king_confrontation_available"
+requires_flag_absent = ""

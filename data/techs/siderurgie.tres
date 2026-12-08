@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "siderurgie"
+display_name = "Sidérurgie"
+description = "Débloque l'Aciérie, qui fond le Fer et le Charbon en Acier."
+icon_text = "Ac"
+color = Color(0.55, 0.55, 0.6, 1)
+cost = {"tech_point": 4}
+prerequisites = ["metallurgie_precoce"]
+unlocks_building = "acierie"
+passive_type = ""
+passive_value = 0.0
+tier = 7
+branch = -1

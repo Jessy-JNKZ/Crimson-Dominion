@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_elf_seedling"
+npc_name = "Le gardien Elowen"
+npc_portrait = "res://assets/images/guild_npcs/elf_seedling.png"
+title = "Des racines dans la pierre"
+summary = "Elowen soutient que son arbre préfère pousser dans la roche. L'arbre semble avoir un avis contraire."
+dialogue_id = "dlg_guild_advanced_guild_adv_elf_seedling"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "resource", "id": "stone", "amount": 100 }, { "type": "resource", "id": "wood", "amount": 90 }, { "type": "victory", "race": "saurien", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Elowen soutient que son arbre préfère pousser dans la roche. L'arbre semble avoir un avis contraire."
+dialogue_offer = "Apportez pierre et bois, puis chassez les saurien du bosquet voisin. Nous demanderons pardon à l'arbre après."
+dialogue_reward = "Vous avez tenu parole. Des racines dans la pierre restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

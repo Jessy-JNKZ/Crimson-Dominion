@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_dwarf_forge"
+npc_name = "Maître-forgeron Bordrek"
+npc_portrait = "res://assets/images/guild_npcs/dwarf_forge.png"
+title = "Le marteau qui choisit son maître"
+summary = "Bordrek a forgé un marteau qui refuse de frapper du métal tiède."
+dialogue_id = "dlg_guild_advanced_guild_adv_dwarf_forge"
+min_age = 3
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "tech", "id": "forge_dairain", "amount": 1 }, { "type": "resource", "id": "steel", "amount": 20 }])
+dialogue_intro = "Bordrek a forgé un marteau qui refuse de frapper du métal tiède."
+dialogue_offer = "Recherchez la forge d'airain et remettez-moi de l'acier. Sinon, il continuera à me juger."
+dialogue_reward = "Vous avez tenu parole. Le marteau qui choisit son maître restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "thrall_ascendant"
+display_name = "Thrall Ascendant"
+description = "Un Thrall qui a bu plus profondément à la source — plus fort, plus résistant, encore loin du Seigneur qu'il pourrait devenir."
+color = Color(0.55, 0.2, 0.18, 1)
+icon_text = "A"
+cost_blood = 0
+cost_bone_dust = 0
+train_seconds = 10.0
+housing_space = 1
+hp = 110
+damage = 20
+defense = 9
+attack_interval = 0.95
+move_speed = 50.0
+attack_range = 14.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = ""
+unit_class = "Légère"
+trained_by = ""

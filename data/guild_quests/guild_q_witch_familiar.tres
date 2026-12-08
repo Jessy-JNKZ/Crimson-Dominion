@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_witch_familiar"
+npc_name = "La sorcière Ilvana"
+npc_portrait = "res://assets/images/guild_npcs/witch_familiar.png"
+title = "Un familier égaré"
+summary = "Son corbeau familier s'est perdu dans vos catacombes. Elle jure qu'il porte un message qu'elle seule peut lire — et qu'il mord quiconque n'est pas elle."
+dialogue_id = "dlg_guild_q_witchfamiliar"
+reward_tech_points = 1
+reward_resource = "bone_dust"
+reward_resource_amount = 20.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 60.0

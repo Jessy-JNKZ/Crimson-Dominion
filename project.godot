@@ -1,0 +1,86 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Crimson Dominion"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://assets/images/icons/logo.png"
+
+[audio]
+
+buses/default_bus_layout="res://audio/bus_layout.tres"
+
+[autoload]
+
+AssetWarmer="*res://scripts/autoload/asset_warmer.gd"
+Loc="*res://scripts/autoload/localization.gd"
+UiTheme="*res://scripts/autoload/ui_theme.gd"
+GameData="*res://scripts/autoload/game_data.gd"
+ResourceManager="*res://scripts/autoload/resource_manager.gd"
+QuestManager="*res://scripts/autoload/quest_manager.gd"
+ArmyManager="*res://scripts/autoload/army_manager.gd"
+TechManager="*res://scripts/autoload/tech_manager.gd"
+GuildManager="*res://scripts/autoload/guild_manager.gd"
+TimeManager="*res://scripts/autoload/time_manager.gd"
+WeatherManager="*res://scripts/autoload/weather_manager.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+SettingsManager="*res://scripts/autoload/settings_manager.gd"
+SessionLog="*res://scripts/autoload/session_log.gd"
+Sfx="*res://scripts/autoload/sfx.gd"
+Music="*res://scripts/autoload/music.gd"
+Fx="*res://scripts/autoload/fx.gd"
+DevConsole="*res://scripts/autoload/dev_console.gd"
+BuildWatermark="*res://scripts/autoload/build_watermark.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+; Passé temporairement à Vulkan (était "d3d12") pour diagnostiquer un
+; plantage natif reproductible (signal 11, même adresse exacte à chaque
+; fois) déclenché en ouvrant le panneau de l'Arène des Thralls — voir la
+; conversation avec l'utilisateur. À remettre sur "d3d12" si Vulkan ne
+; règle pas le problème (peu probable vu le caractère systématique du
+; plantage) ou si le joueur préfère revenir en arrière pour d'autres
+; raisons (performances, etc.).
+rendering_device/driver.windows="vulkan"
+
+[importer_defaults]
+
+font_data_dynamic={
+"antialiasing": 1,
+"generate_mipmaps": false,
+"disable_embedded_bitmaps": true,
+"multichannel_signed_distance_field": false,
+"msdf_pixel_range": 8,
+"msdf_size": 48,
+"allow_system_fallback": true,
+"force_autohinter": true,
+"hinting": 0,
+"subpixel_positioning": 1,
+"oversampling": 0.0
+}
+
+[debug]
+
+file_logging/enable_file_logging=true
+file_logging/log_path="user://logs/godot.log"
+file_logging/max_log_files=5

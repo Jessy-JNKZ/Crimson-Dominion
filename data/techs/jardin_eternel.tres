@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "jardin_eternel"
+display_name = "Jardin Éternel"
+description = "En perfectionnant la Bénédiction des Récoltes, vos jardiniers font naître une Carrière Bénie, produisant de la pierre sans expédition."
+icon_text = "⑮"
+color = Color(0.14, 0.38, 0.3, 1)
+cost = {"tech_point": 2}
+prerequisites = ["tresorerie_souterraine"]
+unlocks_building = "blessed_quarry"
+passive_type = ""
+passive_value = 0.0
+tier = 1
+branch = -1

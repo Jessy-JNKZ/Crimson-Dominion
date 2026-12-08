@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_orc_champion_challenge"
+npc_name = "Le champion Hurgash"
+npc_portrait = "res://assets/images/guild_npcs/orc_champion_challenge.png"
+title = "Un duel qu'il ne peut refuser"
+summary = "Hurgash veut prouver que sa force vaut celle des créatures d'un vampire. Il promet un tribut de guerre, qu'il gagne ou qu'il perde."
+dialogue_id = "dlg_guild_q_orcchampion"
+reward_tech_points = 3
+reward_resource = "blood_orc"
+reward_resource_amount = 5.0
+objective_type = "unit"
+objective_id = "loup_garou"
+objective_amount = 1.0

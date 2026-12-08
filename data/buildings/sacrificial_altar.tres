@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sacrificial_altar"
+display_name = "Autel du Sacrifice"
+description = "Un autel de pierre noire où sacrifier un lot d'unités disponibles. La moitié des ressources investies dans le lot revient, arrondie par ressource ; la Population, elle, ne s'en relève pas."
+size = Vector2i(3, 3)
+color = Color(0.28, 0.05, 0.06, 1)
+icon_text = "†"
+sprite_path = "res://assets/images/buildings/sacrificial_altar.png"
+category = "Militaire"
+is_sacrificial = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 300,
+"bone_dust": 150
+}])
+level_build_seconds = Array[float]([25.0])
+level_hp = Array[int]([160])

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_orc_recruit_test"
+npc_name = "L'éclaireur Ghrun"
+npc_portrait = "res://assets/images/guild_npcs/orc_recruit_test.png"
+title = "La recrue qui donne des ordres"
+summary = "Ghrun cherche un éclaireur. Chaque candidat revient avec un supérieur imaginaire."
+dialogue_id = "dlg_guild_advanced_guild_adv_orc_recruit_test"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "unit", "id": "thrall", "amount": 2 }, { "type": "victory", "race": "orc", "min_level": 1, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Ghrun cherche un éclaireur. Chaque candidat revient avec un supérieur imaginaire."
+dialogue_offer = "Amenez deux Thralls et remportez une victoire contre un camp orc. Je choisirai celui qui écoute encore."
+dialogue_reward = "Vous avez tenu parole. La recrue qui donne des ordres restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

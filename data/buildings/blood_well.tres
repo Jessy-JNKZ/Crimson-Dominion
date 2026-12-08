@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "blood_well"
+display_name = "Puits de Sang"
+description = "Extrait le sang résiduel imprégnant la terre de vos conquêtes."
+size = Vector2i(3, 3)
+color = Color(0.65, 0.08, 0.1, 1)
+icon_text = "B"
+sprite_path = "res://assets/images/buildings/blood_welllv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/blood_welllv1.png", "res://assets/images/buildings/blood_welllv2.png", "res://assets/images/buildings/blood_welllv3.png"])
+evolution_affinity = "growth"
+produces_resource = "blood"
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 0,
+"bone_dust": 60
+}, {
+"blood": 300,
+"bone_dust": 120
+}, {
+"blood": 700,
+"bone_dust": 260
+}])
+level_build_seconds = Array[float]([15.0, 25.0, 40.0])
+level_hp = Array[int]([150, 220, 320])
+level_production_per_min = Array[float]([14.0, 26.0, 44.0])

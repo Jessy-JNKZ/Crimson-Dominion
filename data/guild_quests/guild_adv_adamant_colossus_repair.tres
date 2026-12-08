@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_adamant_colossus_repair"
+npc_name = "Le colosse d'adamant Tor"
+npc_portrait = "res://assets/images/guild_npcs/adamant_colossus_repair.png"
+title = "Le cœur d'adamant bat deux fois"
+summary = "Tor cogne sa propre poitrine comme une enclume : « Mon cœur saute un coup à chaque orage. »"
+dialogue_id = "dlg_guild_advanced_guild_adv_adamant_colossus_repair"
+min_age = 5
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "resource", "id": "adamantine", "amount": 8 }, { "type": "victory", "race": "demon", "min_level": 3, "amount": 1, "max_losses": 2 }])
+dialogue_intro = "Tor cogne sa propre poitrine comme une enclume : « Mon cœur saute un coup à chaque orage. »"
+dialogue_offer = "Rapportez de l'adamant et prouvez que votre armée peut faire taire les démons. Je vérifierai les deux avant de vous confier ma réparation."
+dialogue_reward = "Vous avez tenu parole. Le cœur d'adamant bat deux fois restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

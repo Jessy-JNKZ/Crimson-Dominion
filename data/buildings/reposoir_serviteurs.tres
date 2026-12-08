@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "reposoir_serviteurs"
+display_name = "Reposoir des Serviteurs"
+description = "De simples alcôves taillées à même la pierre, tapissées de bois, où vos serviteurs peuvent se reposer entre deux corvées — chaque Reposoir agrandit la Population maximale du Dominion."
+size = Vector2i(3, 3)
+color = Color(0.35, 0.28, 0.18, 1)
+icon_text = "H"
+sprite_path = "res://assets/images/buildings/reposoir_serviteurslv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/reposoir_serviteurslv1.png", "res://assets/images/buildings/reposoir_serviteurslv2.png"])
+provides_housing = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 150,
+"bone_dust": 60
+}, {
+"blood": 350,
+"bone_dust": 150
+}])
+level_build_seconds = Array[float]([15.0, 25.0])
+level_hp = Array[int]([120, 180])
+level_housing_bonus = Array[int]([2, 4])

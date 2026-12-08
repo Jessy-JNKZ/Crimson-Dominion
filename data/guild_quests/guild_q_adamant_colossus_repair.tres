@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_adamant_colossus_repair"
+npc_name = "Le colosse d'adamant Tor"
+npc_portrait = "res://assets/images/guild_npcs/adamant_colossus_repair.png"
+title = "Une fissure dans le roc"
+summary = "Une fissure a traversé son flanc lors du dernier raid. Il ne demande pas de pitié — il demande de l'adamantine, travaillée avec assez de maîtrise pour sceller la faille."
+dialogue_id = "dlg_guild_q_adamantcolossus"
+reward_tech_points = 5
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "tech_adamantine_working"
+objective_amount = 0.0
+min_age = 5

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_human_debt_collector"
+npc_name = "L'usurier Ferrand"
+npc_portrait = "res://assets/images/guild_npcs/human_debt_collector.png"
+title = "Une saisie sur une forteresse"
+summary = "Ferrand a décidé de saisir une forteresse entière. Il lui manque surtout le courage d'en approcher."
+dialogue_id = "dlg_guild_advanced_guild_adv_human_debt_collector"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "resource", "id": "stone", "amount": 110 }, { "type": "victory", "race": "human", "min_level": 3, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Ferrand a décidé de saisir une forteresse entière. Il lui manque surtout le courage d'en approcher."
+dialogue_offer = "Rapportez pierre et une victoire contre un camp humain de niveau trois. Je remplirai les formulaires."
+dialogue_reward = "Vous avez tenu parole. Une saisie sur une forteresse restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

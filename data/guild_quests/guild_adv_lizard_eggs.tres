@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_lizard_eggs"
+npc_name = "Chasseresse Sszaia"
+npc_portrait = "res://assets/images/guild_npcs/lizard_eggs.png"
+title = "La couvée de verre"
+summary = "Sszaia veille sur des œufs translucides. À travers la coquille, quelque chose compte ses doigts."
+dialogue_id = "dlg_guild_advanced_guild_adv_lizard_eggs"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "victory", "race": "saurien", "min_level": 2, "amount": 1, "max_losses": 3 }, { "type": "resource", "id": "coal", "amount": 55 }])
+dialogue_intro = "Sszaia veille sur des œufs translucides. À travers la coquille, quelque chose compte ses doigts."
+dialogue_offer = "Chassez un camp saurien de niveau deux et ramenez du charbon pour maintenir la chaleur. Ne touchez pas aux œufs."
+dialogue_reward = "Vous avez tenu parole. La couvée de verre restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

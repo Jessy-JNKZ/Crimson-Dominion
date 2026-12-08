@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "night_orchard"
+display_name = "Verger Nocturne"
+description = "Des arbres tordus, nourris à la sève sombre, poussent ici jour et nuit — plus besoin d'expédition pour obtenir du bois."
+size = Vector2i(3, 5)
+color = Color(0.15, 0.3, 0.16, 1)
+icon_text = "N"
+sprite_path = "res://assets/images/buildings/night_orchardlv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/night_orchardlv1.png", "res://assets/images/buildings/night_orchardlv2.png"])
+unlock_tech = "sylve_benie"
+evolution_affinity = "growth"
+produces_resource = "wood"
+max_servants = 4
+requires_staff_to_produce = true
+level_costs = Array[Dictionary]([{
+"blood": 200,
+"wood": 80
+}, {
+"blood": 475,
+"wood": 350
+}])
+level_build_seconds = Array[float]([45.0, 75.0])
+level_hp = Array[int]([170, 250])
+level_production_per_min = Array[float]([40.0, 75.0])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_iron_extraction"
+display_name = "Extraction du Fer"
+description = "Le travail du cuivre ouvre la voie à un métal plus dur — vos Thralls peuvent désormais aussi exploiter les gisements de Fer de la Carte du monde."
+icon_text = "Fe"
+color = Color(0.5, 0.36, 0.3, 1)
+cost = {"tech_point": 2}
+prerequisites = ["menuiserie"]
+unlocks_building = ""
+passive_type = ""
+passive_value = 0.0
+tier = 4
+branch = -3
+bg_resource_id = "iron"

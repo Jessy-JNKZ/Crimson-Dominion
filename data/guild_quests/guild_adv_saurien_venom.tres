@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_saurien_venom"
+npc_name = "Le chasseur Krissk"
+npc_portrait = "res://assets/images/guild_npcs/saurien_venom.png"
+title = "Le poison qui soigne les mauvaises idées"
+summary = "Krissk a créé un remède contre une morsure imaginaire. Il veut maintenant une vraie morsure pour comparer."
+dialogue_id = "dlg_guild_advanced_guild_adv_saurien_venom"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "victory", "race": "saurien", "min_level": 2, "amount": 1, "max_losses": 2 }, { "type": "resource", "id": "coal", "amount": 45 }])
+dialogue_intro = "Krissk a créé un remède contre une morsure imaginaire. Il veut maintenant une vraie morsure pour comparer."
+dialogue_offer = "Remportez une victoire sur un camp saurien et apportez du charbon pour ses fioles. Je ne goûterai rien."
+dialogue_reward = "Vous avez tenu parole. Le poison qui soigne les mauvaises idées restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

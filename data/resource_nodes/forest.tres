@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "forest"
+display_name = "Forêt"
+description = "Un bosquet dense de bois noueux, propice à l'abattage par vos serviteurs."
+resource_id = "wood"
+color = Color(0.18, 0.32, 0.14, 1)
+icon_text = "F"
+size = Vector2i(2, 2)
+base_amount = 600
+gather_rate_per_servant = 10.0
+allowed_unit_ids = ["thrall"]
+sprite_paths = ["res://assets/images/world_map/forest_1.png", "res://assets/images/world_map/forest_2.png"]

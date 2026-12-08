@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_banshee_wail"
+npc_name = "Une banshee sans nom"
+npc_portrait = "res://assets/images/guild_npcs/banshee_wail.png"
+title = "Un chant qu'on ne peut arrêter"
+summary = "Elle hurle depuis trois nuits près des marais. Elle ne demande qu'une chose : qu'on la laisse hurler jusqu'au bout, sans l'interrompre."
+dialogue_id = "dlg_guild_q_banshee"
+reward_tech_points = 2
+reward_resource = "bone_dust"
+reward_resource_amount = 40.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 120.0

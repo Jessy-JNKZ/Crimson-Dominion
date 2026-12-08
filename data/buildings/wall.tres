@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "wall"
+display_name = "Mur d'Os"
+description = "Une palissade d'ossements entassés, marquant la limite de votre domaine."
+size = Vector2i(1, 4)
+color = Color(0.4, 0.35, 0.3, 1)
+icon_text = "#"
+sprite_path = "res://assets/images/buildings/walllv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/walllv1.png", "res://assets/images/buildings/walllv2.png"])
+category = "Défense"
+unlock_tech = "tech_mur_dos"
+is_defense = true
+max_servants = 4
+perimeter_only = true
+level_costs = Array[Dictionary]([{
+"blood": 20,
+"bone_dust": 20
+}, {
+"blood": 90,
+"bone_dust": 90
+}])
+level_build_seconds = Array[float]([20.0, 30.0])
+level_hp = Array[int]([100, 180])

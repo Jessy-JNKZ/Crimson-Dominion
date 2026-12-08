@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_nain_toll"
+npc_name = "Le péager Bromgar"
+npc_portrait = "res://assets/images/guild_npcs/nain_toll.png"
+title = "Un péage pour passer la crevasse"
+summary = "Bromgar garde le seul pont sûr vers les mines. Il ne laisse passer que ceux qui prouvent leur discipline — la vôtre, en l'occurrence."
+dialogue_id = "dlg_guild_q_naintoll"
+reward_tech_points = 1
+reward_resource = "stone"
+reward_resource_amount = 25.0
+objective_type = "tech"
+objective_id = "discipline_martiale"
+objective_amount = 0.0

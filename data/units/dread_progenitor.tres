@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "dread_progenitor"
+display_name = "Progéniteur Redouté"
+description = "Une invocation forgée dans le Mithril, aussi ancienne que le premier sang versé. Puissance et endurance à parts égales."
+color = Color(0.5, 0.65, 0.85, 1)
+icon_text = "P"
+cost_blood = 900
+cost_bone_dust = 400
+train_seconds = 75.0
+housing_space = 4
+hp = 320
+damage = 46
+defense = 26
+attack_interval = 0.85
+move_speed = 50.0
+attack_range = 18.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "tech_mithril_working"
+unit_class = "Lourde"
+trained_by = "summoning_ritual"
+summon_resource_id = "mithril"
+summon_resource_amount = 30

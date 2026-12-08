@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rites_de_lamentation"
+display_name = "Rites de Lamentation"
+description = "Les plaintes des âmes errantes révèlent un rituel d'invocation. Vous pouvez ériger un Antre des Lamentations pour canaliser leurs cris et faire naître des Banshees."
+icon_text = "⑰"
+color = Color(0.38, 0.5, 0.22, 1)
+cost = {"tech_point": 2}
+prerequisites = ["discipline_martiale"]
+unlocks_building = "antre_des_lamentations"
+passive_type = ""
+passive_value = 0.0
+tier = 1
+branch = 1

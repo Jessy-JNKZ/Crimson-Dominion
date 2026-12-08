@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_rat_infestation"
+npc_name = "Aldric, fermier de Valombre"
+npc_portrait = "res://assets/images/guild_npcs/rat_infestation.png"
+title = "Une invasion de rats"
+summary = "Des rats de la taille d'un chien rôdent dans sa cave. Il jure qu'ils chuchotent son nom."
+dialogue_id = "dlg_guild_q_rats"
+reward_tech_points = 1
+reward_resource = "blood"
+reward_resource_amount = 60.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

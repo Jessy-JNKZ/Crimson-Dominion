@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "adamantine_deposit"
+display_name = "Gisement d'Adamantine"
+description = "Des cristaux d'adamantine ecarlate, le materiau le plus rare de tous."
+resource_id = "adamantine"
+color = Color(0.6, 0.15, 0.18, 1)
+icon_text = "Ad"
+size = Vector2i(2, 2)
+base_amount = 90
+gather_rate_per_servant = 1.2
+required_tech = "tech_adamantine_working"
+allowed_unit_ids = ["silver_reaper", "gold_warden"]
+sprite_paths = ["res://assets/images/world_map/adamantine_deposit_1.png", "res://assets/images/world_map/adamantine_deposit_2.png"]

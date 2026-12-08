@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_human_caravan"
+npc_name = "Le marchand Bertaux"
+npc_portrait = "res://assets/images/guild_npcs/human_caravan.png"
+title = "La caravane sans marchandises"
+summary = "Bertaux a vendu le chargement avant le départ. À présent il vend l'histoire de sa disparition."
+dialogue_id = "dlg_guild_advanced_guild_adv_human_caravan"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "resource", "id": "wood", "amount": 100 }, { "type": "resource", "id": "iron", "amount": 50 }, { "type": "victory", "race": "human", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Bertaux a vendu le chargement avant le départ. À présent il vend l'histoire de sa disparition."
+dialogue_offer = "Fournissez bois et fer, puis dégagez la route d'un camp humain de niveau deux. Les clients poseront moins de questions."
+dialogue_reward = "Vous avez tenu parole. La caravane sans marchandises restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_gold_ward"
+display_name = "Rite de Sauve-Avarice"
+description = "Le même rituel, perfectionné contre un poison plus insidieux encore : l'avarice elle-même — débloque le Coffre de l'Avarice, seul lieu capable d'engendrer un Gardien de l'Or."
+icon_text = "Au"
+color = Color(0.75, 0.6, 0.18, 1)
+cost = {"tech_point": 5}
+prerequisites = ["siderurgie"]
+unlocks_building = "vault_of_greed"
+passive_type = ""
+passive_value = 0.0
+tier = 8
+branch = -1

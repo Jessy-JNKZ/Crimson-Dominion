@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "travail_de_loutil"
+display_name = "Travail de l'Outil"
+description = "Des outils adaptés à chaque récolte : vos serviteurs postés sur les gisements de la Carte du monde travaillent plus vite."
+icon_text = "①"
+color = Color(0.6, 0.5, 0.35, 1)
+cost = {"tech_point": 1}
+prerequisites = ["tech_iron_extraction"]
+unlocks_building = ""
+passive_type = "gather_mult"
+passive_value = 0.15
+tier = 5
+branch = -2

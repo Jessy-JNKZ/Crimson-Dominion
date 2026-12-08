@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_void_wraith_whisper"
+npc_name = "Un murmure sans corps"
+npc_portrait = "res://assets/images/guild_npcs/void_wraith_whisper.png"
+title = "Une dette entre le vide et vous"
+summary = "Il n'a plus de corps depuis si longtemps que sa propre voix le surprend encore. Il croit que l'obsidienne travaillée pourrait ancrer cette voix un peu plus longtemps."
+dialogue_id = "dlg_guild_q_voidwraith"
+reward_tech_points = 5
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "tech_obsidian_working"
+objective_amount = 0.0
+min_age = 5

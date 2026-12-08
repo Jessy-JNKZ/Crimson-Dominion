@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "thrall_arena"
+display_name = "Arène des Thralls"
+description = "Un second lieu d'entraînement, plus rude, où vos thralls s'endurcissent au combat en plus grand nombre."
+size = Vector2i(3, 4)
+color = Color(0.25, 0.22, 0.18, 1)
+icon_text = "R"
+sprite_path = "res://assets/images/buildings/thrall_arenalv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/thrall_arenalv1.png", "res://assets/images/buildings/thrall_arenalv2.png"])
+category = "Militaire"
+unlock_tech = "discipline_martiale"
+evolution_affinity = "war"
+evolution_tier2_unit = "thrall_lord"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 180,
+"bone_dust": 80
+}, {
+"blood": 475,
+"bone_dust": 230
+}])
+level_build_seconds = Array[float]([40.0, 65.0])
+level_hp = Array[int]([260, 380])
+level_housing_bonus = Array[int]([15, 28])

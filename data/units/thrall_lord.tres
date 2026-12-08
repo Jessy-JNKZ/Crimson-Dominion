@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "thrall_lord"
+display_name = "Seigneur Thrall"
+description = "Un Thrall Ascendant porté à son apogée par l'Arène — noblesse forcée, loyauté qui ne connaît que le Trône."
+color = Color(0.6, 0.25, 0.1, 1)
+icon_text = "S"
+cost_blood = 0
+cost_bone_dust = 0
+train_seconds = 10.0
+housing_space = 2
+hp = 180
+damage = 32
+defense = 14
+attack_interval = 0.9
+move_speed = 48.0
+attack_range = 14.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = ""
+unit_class = "Lourde"
+trained_by = ""

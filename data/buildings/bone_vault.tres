@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bone_vault"
+display_name = "Coffre-Fort Osseux"
+description = "Un caveau blindé d'ossements pétrifiés, capable d'engloutir bien plus de Sang et d'Os qu'un simple Ossuaire."
+size = Vector2i(4, 4)
+color = Color(0.3, 0.25, 0.35, 1)
+icon_text = "K"
+sprite_path = "res://assets/images/buildings/bone_vaultlv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/bone_vaultlv1.png", "res://assets/images/buildings/bone_vaultlv2.png"])
+unlock_tech = "tresorerie_souterraine"
+evolution_affinity = "growth"
+is_unique = true
+is_storage = true
+storage_resources = Array[String](["blood", "bone_dust"])
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 180,
+"bone_dust": 80
+}, {
+"blood": 475,
+"bone_dust": 230
+}])
+level_build_seconds = Array[float]([40.0, 65.0])
+level_hp = Array[int]([280, 400])
+level_storage_bonus = Array[int]([900, 1600])

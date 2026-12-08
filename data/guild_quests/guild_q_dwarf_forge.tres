@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_dwarf_forge"
+npc_name = "Maître-forgeron Bordrek"
+npc_portrait = "res://assets/images/guild_npcs/dwarf_forge.png"
+title = "Une commande urgente"
+summary = "Bordrek a promis une lame à un client qui n'attend pas. Il manque de fer, et le temps presse."
+dialogue_id = "dlg_guild_q_dwarf"
+reward_tech_points = 2
+reward_resource = "iron"
+reward_resource_amount = 30.0
+objective_type = "resource"
+objective_id = "stone"
+objective_amount = 40.0

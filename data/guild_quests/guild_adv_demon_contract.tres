@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_demon_contract"
+npc_name = "L'émissaire Vorrhak"
+npc_portrait = "res://assets/images/guild_npcs/demon_contract.png"
+title = "Contrat à l'encre qui mord"
+summary = "Vorrhak présente un parchemin qui tente de mordre le pouce de son lecteur."
+dialogue_id = "dlg_guild_advanced_guild_adv_demon_contract"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "resource", "id": "blood_demon", "amount": 4 }, { "type": "victory", "race": "demon", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Vorrhak présente un parchemin qui tente de mordre le pouce de son lecteur."
+dialogue_offer = "Apportez du sang de démon et une victoire sur mes compatriotes. Je veux vérifier que vous savez négocier sans signer."
+dialogue_reward = "Vous avez tenu parole. Contrat à l'encre qui mord restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

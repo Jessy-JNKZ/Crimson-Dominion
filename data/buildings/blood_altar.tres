@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "blood_altar"
+display_name = "Autel du Sang"
+description = "Un autel maculé où le sang de vos ennemis et le vôtre se mêlent en un rituel interdit, distillant les Sangs spéciaux qui donnent forme à vos plus étranges créatures."
+size = Vector2i(3, 4)
+color = Color(0.45, 0.02, 0.08, 1)
+icon_text = "A"
+sprite_path = "res://assets/images/buildings/blood_altarlv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/blood_altarlv1.png", "res://assets/images/buildings/blood_altarlv2.png"])
+unlock_tech = "rites_de_sang"
+evolution_affinity = "war"
+brewable_bloods = Array[String](["blood_orc", "blood_elf", "blood_werewolf", "blood_witch", "blood_demon"])
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 450,
+"bone_dust": 210
+}, {
+"blood": 855,
+"bone_dust": 400
+}])
+level_build_seconds = Array[float]([50.0, 85.0])
+level_hp = Array[int]([220, 320])

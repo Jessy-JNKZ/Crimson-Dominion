@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "blessed_quarry"
+display_name = "Carrière Bénie"
+description = "Une carrière où la pierre se détache d'elle-même sous une bénédiction sylvestre — plus besoin d'expédition pour obtenir de la pierre."
+size = Vector2i(3, 4)
+color = Color(0.32, 0.4, 0.35, 1)
+icon_text = "Y"
+sprite_path = "res://assets/images/buildings/blessed_quarrylv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/blessed_quarrylv1.png", "res://assets/images/buildings/blessed_quarrylv2.png"])
+unlock_tech = "jardin_eternel"
+evolution_affinity = "growth"
+produces_resource = "stone"
+max_servants = 4
+requires_staff_to_produce = true
+level_costs = Array[Dictionary]([{
+"blood": 200,
+"stone": 80
+}, {
+"blood": 475,
+"stone": 350
+}])
+level_build_seconds = Array[float]([45.0, 75.0])
+level_hp = Array[int]([190, 270])
+level_production_per_min = Array[float]([35.0, 65.0])

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tresorerie_souterraine"
+display_name = "Trésorerie Souterraine"
+description = "D'anciens plans retrouvés dans les fondations de l'Autel vous permettent d'ériger un Coffre-Fort Osseux, bien plus vaste qu'un simple Ossuaire."
+icon_text = "⑦"
+color = Color(0.5, 0.42, 0.15, 1)
+cost = {"tech_point": 1}
+prerequisites = []
+unlocks_building = "bone_vault"
+passive_type = ""
+passive_value = 0.0
+tier = 0
+branch = -1

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_werewolf_moon"
+npc_name = "Le solitaire Kael"
+npc_portrait = "res://assets/images/guild_npcs/werewolf_moon.png"
+title = "Hurlements sous la pleine lune"
+summary = "Kael perd le contrôle certaines nuits. Il demande qu'on l'enchaîne avant le coucher du soleil — et qu'on le libère au matin."
+dialogue_id = "dlg_guild_q_werewolf"
+reward_tech_points = 2
+reward_resource = "blood_werewolf"
+reward_resource_amount = 3.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 90.0

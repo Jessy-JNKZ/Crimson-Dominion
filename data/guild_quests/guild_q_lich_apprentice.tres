@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_lich_apprentice"
+npc_name = "L'apprenti Yorin"
+npc_portrait = "res://assets/images/guild_npcs/lich_apprentice.png"
+title = "Un premier sortilège"
+summary = "Yorin veut prouver sa valeur en relevant un mort tout seul. Il ne lui manque qu'un peu de sang pour animer le rituel — et beaucoup de courage."
+dialogue_id = "dlg_guild_q_lich"
+reward_tech_points = 3
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "blood"
+objective_amount = 80.0

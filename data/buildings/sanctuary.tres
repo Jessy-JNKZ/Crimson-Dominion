@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sanctuary"
+display_name = "Charnier Ancestral"
+description = "D'anciens ossements, enfouis depuis des siècles sous votre domaine, y sont exhumés et réduits en une poussière bénite par vos rites."
+size = Vector2i(3, 3)
+color = Color(0.45, 0.35, 0.6, 1)
+icon_text = "C"
+sprite_path = "res://assets/images/buildings/sanctuarylv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/sanctuarylv1.png", "res://assets/images/buildings/sanctuarylv2.png"])
+evolution_affinity = "growth"
+produces_resource = "bone_dust"
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 120,
+"bone_dust": 0
+}, {
+"blood": 500,
+"bone_dust": 150
+}])
+level_build_seconds = Array[float]([20.0, 30.0])
+level_hp = Array[int]([150, 220])
+level_production_per_min = Array[float]([12.0, 23.0])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_garde_dairain_forge"
+npc_name = "Le garde d'airain Kelmor"
+npc_portrait = "res://assets/images/guild_npcs/garde_dairain_forge.png"
+title = "Une armure qui ne rouille jamais"
+summary = "Kelmor veut faire forger une réplique de son armure pour la Guilde. Il fournit le plan ; il ne manque qu'une forge digne de ce nom pour le réaliser."
+dialogue_id = "dlg_guild_q_gardedairain"
+reward_tech_points = 3
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "forge_dairain"
+objective_amount = 0.0
+min_age = 2

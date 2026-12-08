@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_human_caravan"
+npc_name = "Le marchand Bertaux"
+npc_portrait = "res://assets/images/guild_npcs/human_caravan.png"
+title = "Une caravane à escorter"
+summary = "Bertaux traverse vos terres avec une cargaison de pierre. Il craint les bandits plus que votre réputation."
+dialogue_id = "dlg_guild_q_caravan"
+reward_tech_points = 2
+reward_resource = "stone"
+reward_resource_amount = 50.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

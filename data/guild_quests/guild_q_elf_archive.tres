@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_elf_archive"
+npc_name = "Archiviste Sylwen"
+npc_portrait = "res://assets/images/guild_npcs/elf_archive.png"
+title = "Manuscrits perdus"
+summary = "Des tomes anciens dorment sous les racines d'un chêne millénaire. Sylwen craint que l'humidité ne les efface avant elle."
+dialogue_id = "dlg_guild_q_elf"
+reward_tech_points = 2
+reward_resource = "wood"
+reward_resource_amount = 40.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

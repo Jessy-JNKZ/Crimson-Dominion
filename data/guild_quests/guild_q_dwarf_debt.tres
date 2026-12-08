@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_dwarf_debt"
+npc_name = "Le comptable Hodrig"
+npc_portrait = "res://assets/images/guild_npcs/dwarf_debt.png"
+title = "Une dette de famille"
+summary = "Son grand-père devait du fer à un vampire mort depuis un siècle. Hodrig, à cheval sur l'honneur, insiste pour la régler — n'importe lequel d'entre vous fera l'affaire."
+dialogue_id = "dlg_guild_q_dwarfdebt"
+reward_tech_points = 2
+reward_resource = "stone"
+reward_resource_amount = 30.0
+objective_type = "resource"
+objective_id = "iron"
+objective_amount = 50.0
+min_age = 2

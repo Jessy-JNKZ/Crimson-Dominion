@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "summoning_ritual"
+display_name = "Cercle d'Invocation"
+description = "Un cercle tracé dans le sang le plus ancien, où le Mithril, l'Obsidienne et l'Adamantine peuvent être consumés pour donner corps aux invocations les plus puissantes du domaine."
+size = Vector2i(4, 4)
+color = Color(0.3, 0.1, 0.14, 1)
+icon_text = "†"
+sprite_path = "res://assets/images/buildings/summoning_ritual.png"
+category = "Militaire"
+unlock_tech = "cercle_invocation"
+trains_units = true
+max_servants = 4
+is_unique = true
+level_costs = Array[Dictionary]([{
+"gold_ore": 60,
+"refined_steel": 60,
+"reinforced_wood": 80,
+"silver_ore": 60,
+"stone_block": 80
+}, {
+"gold_ore": 120,
+"refined_steel": 120,
+"reinforced_wood": 160,
+"silver_ore": 120,
+"stone_block": 160
+}])
+level_build_seconds = Array[float]([175.0, 260.0])
+level_hp = Array[int]([450, 630])
+level_housing_bonus = Array[int]([6, 12])

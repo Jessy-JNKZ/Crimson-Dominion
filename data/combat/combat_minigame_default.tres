@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CombatMinigameConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/combat_minigame_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+power_exponent = 2.0
+ratio_min = 0.02
+ratio_max = 0.98
+max_swing = 0.22
+k = 8.0
+tactic_scale = 6.0
+noise_cautious = 0.5
+noise_balanced = 1.0
+noise_bold = 2.0
+default_rounds = 3
+rounds_by_race = {
+"demon": 4,
+"demon_king": 5
+}
+raid_rounds = 3
+raid_command_window_seconds = 20.0
+victory_loss_min = 0.05
+victory_loss_max = 0.45
+enemy_round_loss_max = 0.65
+defeat_loss_min = 0.6
+defeat_loss_max = 1.0
+raid_loss_mult_min = 0.4

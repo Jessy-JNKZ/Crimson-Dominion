@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_garde_dairain_forge"
+npc_name = "Le garde d'airain Kelmor"
+npc_portrait = "res://assets/images/guild_npcs/garde_dairain_forge.png"
+title = "Une armure pour le dernier rang"
+summary = "Kelmor veut équiper celui qui protège la retraite, pas celui qui parade devant la troupe."
+dialogue_id = "dlg_guild_advanced_guild_adv_garde_dairain_forge"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "unit", "id": "garde_dairain", "amount": 1 }, { "type": "resource", "id": "iron", "amount": 60 }])
+dialogue_intro = "Kelmor veut équiper celui qui protège la retraite, pas celui qui parade devant la troupe."
+dialogue_offer = "Remettez-moi un Garde d'Airain et du fer. Je testerai son armure en première ligne."
+dialogue_reward = "Vous avez tenu parole. Une armure pour le dernier rang restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

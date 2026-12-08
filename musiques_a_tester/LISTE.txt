@@ -1,0 +1,31 @@
+MUSIQUES A TESTER - toutes sous licence CC0 (domaine public, source : opengameart.org)
+Ecoute-les et donne-moi tes choix (ex. "1A, 2A, 3A, 4A, 5A, 6A, 7 orage+foret").
+Ce dossier est ignore par Godot (.gdignore) : rien n'est encore integre au jeu.
+
+1_bataille_assaut  (musique du mini-jeu quand on attaque un campement)
+  A  Battle Theme A          - cynicmusic  - orchestral epique, cordes et cors
+  B  Battle Theme B for RPG  - cynicmusic  - plus court, clavecin au milieu
+  C  Determined Pursuit      - Emma_MA     - boucle orchestrale energique
+
+2_bataille_defense_empire  (quand un raid attaque votre Empire, plus sombre)
+  A  Evil Approach           - nene        - cuivres, timbales, ambiance maléfique
+  B  Laments of the War      - Cethiel     - choeurs, tambours, guerre lourde
+
+3_bataille_roi_demon  (bataille finale)
+  A  Epic Boss Battle        - Juhani Junkala - boucle sans coupure, style God of War
+  B  Sinister Boss Appears   - cynicmusic  - intro de boss tres maléfique
+
+4_victoire  (jingle apres une bataille gagnee)
+  A  Victory Theme for RPG   - cynicmusic  (la fin est un peu abrupte, je la fondrai)
+
+5_defaite  (jingle apres une bataille perdue)
+  A  Laments of the War      - Cethiel     (je n'en garderai qu'une dizaine de secondes)
+     -> si tu preferes, je peux utiliser un autre morceau ; dis-le moi
+
+6_fin_du_jeu  (apres la victoire sur le Roi Demon)
+  A  New Sunrise             - nene        - orchestral, choeurs, aube
+
+7_ambiances  (sons de fond en boucle pendant les batailles selon le terrain)
+  orage    Dark Rainy Night        - kindland   - pluie + tonnerre
+  foret    Forest Ambience         - TinyWorlds - oiseaux, vent dans les arbres
+  tombeau  Forgotten Tombs         - kindland   - souterrain/ruines (a jouer bas)

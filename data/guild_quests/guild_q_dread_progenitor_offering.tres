@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_dread_progenitor_offering"
+npc_name = "Le Progéniteur Redouté"
+npc_portrait = "res://assets/images/guild_npcs/dread_progenitor_offering.png"
+title = "Une offrande ancienne"
+summary = "Il ne parle presque jamais. Cette nuit, il demande de l'obsidienne pour un rituel qu'il refuse de décrire — et que vous préférez ne pas connaître."
+dialogue_id = "dlg_guild_q_dreadprogenitor"
+reward_tech_points = 5
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "obsidian"
+objective_amount = 15.0
+min_age = 5

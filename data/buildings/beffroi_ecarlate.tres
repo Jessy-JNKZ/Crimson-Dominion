@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "beffroi_ecarlate"
+display_name = "Beffroi Écarlate"
+description = "Un beffroi maudit où les chauves-souris vampiriques nichent par nuées, prêtes à fondre sur les défenses ennemies au moindre appel — dressé une fois Valombre vidée de son sang."
+size = Vector2i(4, 4)
+color = Color(0.3, 0.06, 0.08, 1)
+icon_text = "N"
+sprite_path = "res://assets/images/buildings/beffroi_ecarlatelv1.png"
+category = "Militaire"
+unlock_flag = "village_drained"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 320,
+"bone_dust": 150
+}, {
+"blood": 640,
+"bone_dust": 300
+}])
+level_build_seconds = Array[float]([65.0, 125.0])
+level_hp = Array[int]([230, 340])
+level_housing_bonus = Array[int]([10, 18])

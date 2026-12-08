@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_elf_seedling"
+npc_name = "Le gardien Elowen"
+npc_portrait = "res://assets/images/guild_npcs/elf_seedling.png"
+title = "Une graine à planter avant l'aube"
+summary = "Un arbre-mère se meurt. Elowen a besoin de bois pour ériger une palissade protectrice autour de la jeune pousse qui doit le remplacer."
+dialogue_id = "dlg_guild_q_elfseedling"
+reward_tech_points = 2
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "wood"
+objective_amount = 60.0

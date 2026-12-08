@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Builds exportés (itch.io, etc.) — binaires volumineux, jamais versionnés
+/builds/
+
+# Filigrane de build (voir scripts/autoload/build_watermark.gd) — généré et
+# supprimé par le script de build à chaque export, jamais tenu à jour ici
+/build_info.txt
+
+# Résultats, journaux et sauvegardes synthétiques de tests
+/.test-results/
+/.test-*.log
+
+# Exécutables du moteur Godot (à télécharger sur godotengine.org) — 173 Mo,
+# au-delà de la limite de 100 Mo par fichier de GitHub
+/Godot_v*.exe
+/export_templates/
+
+# Fichiers locaux de Claude Code
+/.claude/

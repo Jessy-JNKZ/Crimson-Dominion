@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_masked_courier"
+npc_name = "Un courrier masqué"
+npc_portrait = "res://assets/images/guild_npcs/masked_courier.png"
+title = "Un paquet qui ne doit pas s'ouvrir"
+summary = "Il refuse de dire ce que contient la caisse, ni pour qui elle est destinée. Juste qu'elle doit traverser vos terres intacte — et sans qu'on y jette un œil."
+dialogue_id = "dlg_guild_q_courier"
+reward_tech_points = 1
+reward_resource = "stone"
+reward_resource_amount = 45.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

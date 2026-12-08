@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_obsidian_working"
+display_name = "Ouvraison de l'Obsidienne"
+description = "Perce le secret de l'obsidienne violette, née des volcans d'un autre âge — ouvre l'accès à ses gisements, et à l'un des trois matériaux d'invocation ultimes."
+icon_text = "Ob"
+color = Color(0.42, 0.28, 0.55, 1)
+cost = {"tech_point": 2}
+prerequisites = ["tech_gold_ward"]
+unlocks_building = ""
+passive_type = ""
+passive_value = 0.0
+tier = 9
+branch = -1
+bg_resource_id = "obsidian"

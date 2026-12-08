@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "acierie"
+display_name = "Aciérie"
+description = "Fond le fer au charbon ardent pour en tirer de l'acier. Consomme du Fer et du Charbon pour produire de l'Acier. Nv.3 : peut aussi raffiner de l'Acier en Lingot d'Acier, à la demande."
+size = Vector2i(3, 3)
+color = Color(0.55, 0.55, 0.6, 1)
+icon_text = "Ac"
+sprite_path = "res://assets/images/buildings/acierielv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/acierielv1.png", "res://assets/images/buildings/acierielv2.png"])
+unlock_tech = "siderurgie"
+produces_resource = "steel"
+consumes_resources = {
+"coal": 1.0,
+"iron": 1.5
+}
+manual_production = true
+max_servants = 4
+secondary_produces_resource = "refined_steel"
+secondary_consumes_resource = "steel"
+secondary_unlock_level = 3
+level_costs = Array[Dictionary]([{
+"brick": 100,
+"iron": 150,
+"plank": 150
+}, {
+"brick": 250,
+"iron": 320,
+"plank": 350
+}, {
+"brick": 450,
+"iron": 550,
+"plank": 600
+}])
+level_build_seconds = Array[float]([105.0, 205.0, 400.0])
+level_hp = Array[int]([300, 420, 520])
+level_production_per_min = Array[float]([15.0, 30.0, 40.0])

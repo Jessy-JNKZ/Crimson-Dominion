@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_undead_memory"
+npc_name = "Une ombre sans visage"
+npc_portrait = "res://assets/images/guild_npcs/undead_memory.png"
+title = "La mémoire dans la cendre"
+summary = "L'ombre sans visage se souvient d'un incendie qui n'a pas encore eu lieu."
+dialogue_id = "dlg_guild_advanced_guild_adv_undead_memory"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "time", "amount": 150 }, { "type": "resource", "id": "coal", "amount": 45 }])
+dialogue_intro = "L'ombre sans visage se souvient d'un incendie qui n'a pas encore eu lieu."
+dialogue_offer = "Attendez son prochain souvenir et ramenez du charbon. Je comparerai les dates avant d'allumer quoi que ce soit."
+dialogue_reward = "Vous avez tenu parole. La mémoire dans la cendre restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

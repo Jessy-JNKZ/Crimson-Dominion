@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_banshee_wail"
+npc_name = "Une banshee sans nom"
+npc_portrait = "res://assets/images/guild_npcs/banshee_wail.png"
+title = "La note que personne ne tient"
+summary = "La banshee sans nom promet de chanter moins fort. Ses voisins demandent plutôt de nouvelles fenêtres."
+dialogue_id = "dlg_guild_advanced_guild_adv_banshee_wail"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "victory", "race": "mort_vivant", "min_level": 2, "amount": 1, "max_losses": 3 }, { "type": "resource", "id": "wood", "amount": 90 }])
+dialogue_intro = "La banshee sans nom promet de chanter moins fort. Ses voisins demandent plutôt de nouvelles fenêtres."
+dialogue_offer = "Vainquez un camp de morts-vivants et apportez du bois pour remettre les volets en place. Dans cet ordre, de préférence."
+dialogue_reward = "Vous avez tenu parole. La note que personne ne tient restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

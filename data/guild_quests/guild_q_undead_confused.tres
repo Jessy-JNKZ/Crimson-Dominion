@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_undead_confused"
+npc_name = "Un mort-vivant égaré"
+npc_portrait = "res://assets/images/guild_npcs/undead_confused.png"
+title = "Que suis-je censé faire ?"
+summary = "Il s'est relevé sans souvenir ni instructions. Il erre depuis trois jours en répétant la même question."
+dialogue_id = "dlg_guild_q_undead"
+reward_tech_points = 1
+reward_resource = "bone_dust"
+reward_resource_amount = 30.0
+objective_type = "resource"
+objective_id = "blood"
+objective_amount = 20.0

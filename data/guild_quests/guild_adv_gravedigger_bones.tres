@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_gravedigger_bones"
+npc_name = "Le fossoyeur Renfrow"
+npc_portrait = "res://assets/images/guild_npcs/gravedigger_bones.png"
+title = "La tombe du mauvais propriétaire"
+summary = "Renfrow a enterré un homme sous le nom de son cheval. Le cheval réclame réparation."
+dialogue_id = "dlg_guild_advanced_guild_adv_gravedigger_bones"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "resource", "id": "bone_dust", "amount": 80 }, { "type": "resource", "id": "stone", "amount": 85 }, { "type": "victory", "race": "mort_vivant", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Renfrow a enterré un homme sous le nom de son cheval. Le cheval réclame réparation."
+dialogue_offer = "Apportez os et pierre, puis sécurisez un camp de morts-vivants. Je corrigerai l'épitaphe ensuite."
+dialogue_reward = "Vous avez tenu parole. La tombe du mauvais propriétaire restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

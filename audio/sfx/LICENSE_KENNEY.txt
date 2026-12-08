@@ -1,0 +1,3 @@
+Sons de audio/sfx/ui (sauf achat.mp3), audio/sfx/impact et audio/sfx/rpg :
+packs "UI Audio", "Impact Sounds" et "RPG Audio" de Kenney (https://kenney.nl),
+licence Creative Commons CC0 (domaine public) — aucune attribution requise.

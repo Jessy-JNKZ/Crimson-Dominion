@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "briqueterie"
+display_name = "Briqueterie"
+description = "Cuit la pierre brute en briques solides. Consomme de la Pierre pour produire de la Brique. Nv.3 (Âge de l'Argent et de l'Or) : peut aussi tailler des Briques en Bloc de Pierre, à la demande."
+size = Vector2i(3, 4)
+color = Color(0.55, 0.28, 0.22, 1)
+icon_text = "Bq"
+sprite_path = "res://assets/images/buildings/briqueterielv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/briqueterielv1.png", "res://assets/images/buildings/briqueterielv2.png"])
+unlock_tech = "tailledepierre"
+produces_resource = "brick"
+consumes_resources = {
+"stone": 2.0
+}
+manual_production = true
+max_servants = 4
+secondary_produces_resource = "stone_block"
+secondary_consumes_resource = "brick"
+secondary_unlock_level = 3
+level_costs = Array[Dictionary]([{
+"plank": 80,
+"stone": 150
+}, {
+"plank": 200,
+"stone": 400
+}, {
+"plank": 350,
+"stone": 700
+}])
+level_build_seconds = Array[float]([90.0, 165.0, 310.0])
+level_hp = Array[int]([220, 320, 400])
+level_production_per_min = Array[float]([18.0, 36.0, 48.0])
+level_required_age = Array[int]([-1, 4, 4])

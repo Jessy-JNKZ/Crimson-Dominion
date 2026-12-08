@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_lizard_eggs"
+npc_name = "Chasseresse Sszaia"
+npc_portrait = "res://assets/images/guild_npcs/lizard_eggs.png"
+title = "Des œufs à protéger"
+summary = "Un nid de saurien menacé par des pillards des marais. Sszaia demande une garde, ne serait-ce que pour une nuit."
+dialogue_id = "dlg_guild_q_saurien"
+reward_tech_points = 2
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 90.0

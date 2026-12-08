@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_orc_recruit_test"
+npc_name = "L'éclaireur Ghrun"
+npc_portrait = "res://assets/images/guild_npcs/orc_recruit_test.png"
+title = "Une recrue à l'essai"
+summary = "Ghrun doute qu'un thrall dressé puisse suivre le rythme d'un guerrier orc en patrouille. Il promet de le renvoyer entier. Probablement."
+dialogue_id = "dlg_guild_q_orcrecruit"
+reward_tech_points = 1
+reward_resource = "blood_orc"
+reward_resource_amount = 3.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

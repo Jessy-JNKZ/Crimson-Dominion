@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "silver_reaper"
+display_name = "Faucheur d'Argent"
+description = "Un serviteur passé par le Rite de Sauve-Argent : sa chair ne craint plus la morsure du métal blanc. Seule unité capable de travailler un gisement d'Argent."
+color = Color(0.62, 0.62, 0.68, 1)
+icon_text = "R"
+cost_blood = 140
+cost_bone_dust = 70
+train_seconds = 22.0
+housing_space = 2
+hp = 150
+damage = 26
+defense = 14
+attack_interval = 0.9
+move_speed = 52.0
+attack_range = 16.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "tech_silver_ward"
+unit_class = "Lourde"
+trained_by = "sanctuary_of_silver"

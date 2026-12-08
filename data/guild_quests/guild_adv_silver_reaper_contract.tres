@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_silver_reaper_contract"
+npc_name = "La faucheuse d'argent Nyx"
+npc_portrait = "res://assets/images/guild_npcs/silver_reaper_contract.png"
+title = "Le fil argenté des serments"
+summary = "Nyx conserve chaque promesse rompue sous forme d'un fil d'argent. La bobine déborde."
+dialogue_id = "dlg_guild_advanced_guild_adv_silver_reaper_contract"
+min_age = 4
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "unit", "id": "silver_reaper", "amount": 1 }, { "type": "resource", "id": "silver_ore", "amount": 18 }])
+dialogue_intro = "Nyx conserve chaque promesse rompue sous forme d'un fil d'argent. La bobine déborde."
+dialogue_offer = "Confiez-moi une Faucheuse d'Argent et du minerai d'argent. Je nouerai les serments les plus dangereux."
+dialogue_reward = "Vous avez tenu parole. Le fil argenté des serments restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

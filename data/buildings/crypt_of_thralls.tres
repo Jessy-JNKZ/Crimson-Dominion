@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "crypt_of_thralls"
+display_name = "Crypte des Thralls"
+description = "Vos serviteurs y sont enrôlés et dressés pour le combat."
+size = Vector2i(3, 5)
+color = Color(0.2, 0.2, 0.25, 1)
+icon_text = "C"
+sprite_path = "res://assets/images/buildings/crypt_of_thrallslv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/crypt_of_thrallslv1.png", "res://assets/images/buildings/crypt_of_thrallslv2.png", "res://assets/images/buildings/crypt_of_thrallslv3.png"])
+category = "Militaire"
+evolution_affinity = "war"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 100,
+"bone_dust": 80
+}, {
+"blood": 350,
+"bone_dust": 200
+}, {
+"blood": 800,
+"bone_dust": 450
+}])
+level_build_seconds = Array[float]([20.0, 30.0, 50.0])
+level_hp = Array[int]([180, 260, 380])
+level_housing_bonus = Array[int]([3, 6, 11])

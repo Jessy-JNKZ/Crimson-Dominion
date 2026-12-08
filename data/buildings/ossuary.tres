@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ossuary"
+display_name = "Ossuaire"
+description = "Catacombes fortifiées où vous mettez sang et poussière d'ossements à l'abri des pillards."
+size = Vector2i(4, 3)
+color = Color(0.35, 0.3, 0.4, 1)
+icon_text = "O"
+sprite_path = "res://assets/images/buildings/ossuarylv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/ossuarylv1.png", "res://assets/images/buildings/ossuarylv2.png", "res://assets/images/buildings/ossuarylv3.png"])
+evolution_affinity = "growth"
+is_storage = true
+storage_resources = Array[String](["blood", "bone_dust"])
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 120,
+"bone_dust": 0
+}, {
+"blood": 350,
+"bone_dust": 130
+}, {
+"blood": 650,
+"bone_dust": 280
+}])
+level_build_seconds = Array[float]([15.0, 25.0, 40.0])
+level_hp = Array[int]([120, 180, 260])
+level_storage_bonus = Array[int]([300, 800, 1500])

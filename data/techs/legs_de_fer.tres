@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "legs_de_fer"
+display_name = "Legs de Fer"
+description = "Votre domaine peut désormais loger bien plus de serviteurs, forgés dans la discipline de l'Âge du Fer."
+icon_text = "③"
+color = Color(0.45, 0.45, 0.48, 1)
+cost = {"tech_point": 1}
+prerequisites = ["siderurgie"]
+unlocks_building = ""
+passive_type = "housing_mult"
+passive_value = 0.3
+tier = 8
+branch = -3

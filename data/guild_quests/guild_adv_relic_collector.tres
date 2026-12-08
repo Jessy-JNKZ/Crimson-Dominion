@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_relic_collector"
+npc_name = "La collectionneuse Yseult"
+npc_portrait = "res://assets/images/guild_npcs/relic_collector.png"
+title = "Une vitrine pour l'impossible"
+summary = "Yseult souhaite exposer une relique que nul visiteur ne doit approcher. Sa galerie manque de murs."
+dialogue_id = "dlg_guild_advanced_guild_adv_relic_collector"
+min_age = 5
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "resource", "id": "mithril", "amount": 8 }, { "type": "resource", "id": "obsidian", "amount": 8 }])
+dialogue_intro = "Yseult souhaite exposer une relique que nul visiteur ne doit approcher. Sa galerie manque de murs."
+dialogue_offer = "Livrez du mithril et de l'obsidienne ; je construirai une vitrine assez éloignée des curieux."
+dialogue_reward = "Vous avez tenu parole. Une vitrine pour l'impossible restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

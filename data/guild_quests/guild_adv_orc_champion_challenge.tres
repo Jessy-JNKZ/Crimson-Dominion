@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_orc_champion_challenge"
+npc_name = "Le champion Hurgash"
+npc_portrait = "res://assets/images/guild_npcs/orc_champion_challenge.png"
+title = "Le duel qui n'a pas eu lieu"
+summary = "Hurgash a défié une montagne. La montagne n'a toujours pas répondu."
+dialogue_id = "dlg_guild_advanced_guild_adv_orc_champion_challenge"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "unit", "id": "loup_garou", "amount": 1 }, { "type": "victory", "race": "orc", "min_level": 3, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Hurgash a défié une montagne. La montagne n'a toujours pas répondu."
+dialogue_offer = "Confiez-moi un Loup-Garou et prouvez votre force contre un camp orc de niveau trois. Je parlerai à la montagne après."
+dialogue_reward = "Vous avez tenu parole. Le duel qui n'a pas eu lieu restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

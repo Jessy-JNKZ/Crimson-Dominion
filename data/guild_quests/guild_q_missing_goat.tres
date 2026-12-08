@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_missing_goat"
+npc_name = "Une veuve du hameau"
+npc_portrait = "res://assets/images/guild_npcs/missing_goat.png"
+title = "La chèvre a disparu"
+summary = "Grenouille, sa chèvre, a filé vers la forêt hantée. Elle promet une récompense pour son retour... ou une messe pour son âme."
+dialogue_id = "dlg_guild_q_goat"
+reward_tech_points = 1
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "bone_dust"
+objective_amount = 20.0

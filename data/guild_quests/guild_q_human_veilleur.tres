@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_human_veilleur"
+npc_name = "Le veilleur Osric"
+npc_portrait = "res://assets/images/guild_npcs/human_veilleur.png"
+title = "Une veille qui n'en finit plus"
+summary = "Osric garde un puits maudit depuis trois générations. Il commence à se demander si quelqu'un se souvient seulement pourquoi."
+dialogue_id = "dlg_guild_q_veilleur"
+reward_tech_points = 3
+reward_resource = "bone_dust"
+reward_resource_amount = 25.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 120.0

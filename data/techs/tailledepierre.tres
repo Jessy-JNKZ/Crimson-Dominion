@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tailledepierre"
+display_name = "Taille de Pierre"
+description = "Débloque la Briqueterie, qui transforme la Pierre brute en Briques."
+icon_text = "Bq"
+color = Color(0.55, 0.28, 0.22, 1)
+cost = {"tech_point": 3}
+prerequisites = ["tech_copper_extraction|tech_iron_extraction", "menuiserie"]
+unlocks_building = "briqueterie"
+passive_type = ""
+passive_value = 0.0
+tier = 5
+branch = -1

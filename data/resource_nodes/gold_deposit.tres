@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "gold_deposit"
+display_name = "Gisement d'Or"
+description = "Une poche d'or natif, rare et convoitee."
+resource_id = "gold_ore"
+color = Color(0.75, 0.6, 0.18, 1)
+icon_text = "Au"
+size = Vector2i(2, 2)
+base_amount = 200
+gather_rate_per_servant = 2.0
+required_tech = "tech_gold_ward"
+allowed_unit_ids = ["gold_warden"]
+sprite_paths = ["res://assets/images/world_map/gold_deposit_1.png", "res://assets/images/world_map/gold_deposit_2.png"]

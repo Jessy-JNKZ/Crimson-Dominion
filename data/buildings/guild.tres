@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild"
+display_name = "Guilde des Aventuriers"
+description = "Un carrefour où émissaires et suppliants de tous les peuples voisins viennent déposer leurs contrats — récompensés en Sang, en ressources, et surtout en Technologie."
+size = Vector2i(3, 4)
+color = Color(0.52, 0.42, 0.18, 1)
+icon_text = "G"
+sprite_path = "res://assets/images/buildings/guild.png"
+is_guild = true
+max_servants = 4
+is_unique = true
+level_costs = Array[Dictionary]([{
+"blood": 60,
+"bone_dust": 60
+}])
+level_build_seconds = Array[float]([20.0])
+level_hp = Array[int]([200])

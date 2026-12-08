@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_silver_ward"
+display_name = "Rite de Sauve-Argent"
+description = "Un rituel douloureux qui immunise la chair d'un serviteur contre la morsure de l'argent — débloque le Sanctuaire d'Argent, seul lieu capable d'engendrer un Faucheur d'Argent."
+icon_text = "Ag"
+color = Color(0.6, 0.6, 0.64, 1)
+cost = {"tech_point": 5}
+prerequisites = ["meute_de_guerre", "siderurgie"]
+unlocks_building = "sanctuary_of_silver"
+passive_type = ""
+passive_value = 0.0
+tier = 8
+branch = 1

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_mithril_working"
+display_name = "Ouvraison du Mithril"
+description = "Perce le secret du mithril bleuté, léger et pourtant inflexible — ouvre l'accès à ses gisements, et à l'un des trois matériaux d'invocation ultimes."
+icon_text = "Mi"
+color = Color(0.5, 0.65, 0.85, 1)
+cost = {"tech_point": 2}
+prerequisites = ["tech_gold_ward"]
+unlocks_building = ""
+passive_type = ""
+passive_value = 0.0
+tier = 9
+branch = -2
+bg_resource_id = "mithril"

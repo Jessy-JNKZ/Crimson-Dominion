@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_thrall_complaint"
+npc_name = "L'un de vos propres thralls"
+npc_portrait = "res://assets/images/guild_npcs/thrall_complaint.png"
+title = "Un congé pour les morts"
+summary = "Un de vos Thralls réclame une journée de repos. Il admet ne pas savoir ce qu'il ferait de la nuit."
+dialogue_id = "dlg_guild_advanced_guild_adv_thrall_complaint"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "time", "amount": 180 }, { "type": "resource", "id": "bone_dust", "amount": 45 }])
+dialogue_intro = "Un de vos Thralls réclame une journée de repos. Il admet ne pas savoir ce qu'il ferait de la nuit."
+dialogue_offer = "Laissez passer du temps et fournissez de la poussière d'ossements pour une salle de repos. Je promets une chaise."
+dialogue_reward = "Vous avez tenu parole. Un congé pour les morts restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

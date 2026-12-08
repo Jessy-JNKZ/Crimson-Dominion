@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_gold_warden_relic"
+npc_name = "Le gardien doré Ossian"
+npc_portrait = "res://assets/images/guild_npcs/gold_warden_relic.png"
+title = "Une armure à restaurer"
+summary = "Ossian garde une relique depuis des siècles, mais son armure ternit. Il veut une preuve que ce Dominion mérite qu'on le protège aussi bien que ce qu'il garde."
+dialogue_id = "dlg_guild_q_goldwarden"
+reward_tech_points = 4
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "tech_gold_ward"
+objective_amount = 0.0
+min_age = 4

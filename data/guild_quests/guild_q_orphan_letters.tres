@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_orphan_letters"
+npc_name = "Une orpheline de Cendrelune"
+npc_portrait = "res://assets/images/guild_npcs/orphan_letters.png"
+title = "Des lettres jamais envoyées"
+summary = "Elle écrit chaque soir à des parents qu'elle sait morts. Elle demande juste que quelqu'un reste assez longtemps pour la voir en terminer une."
+dialogue_id = "dlg_guild_q_orphan"
+reward_tech_points = 1
+reward_resource = "bone_dust"
+reward_resource_amount = 15.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 60.0

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rites_de_sang"
+display_name = "Rites de Sang"
+description = "En mêlant sang d'orc au vôtre lors d'un rituel interdit, vous apprenez à ériger un Autel du Sang."
+icon_text = "③"
+color = Color(0.5, 0.15, 0.1, 1)
+cost = {"tech_point": 2}
+prerequisites = ["jardin_eternel|sylve_benie"]
+unlocks_building = "blood_altar"
+passive_type = ""
+passive_value = 0.0
+tier = 2
+branch = -1

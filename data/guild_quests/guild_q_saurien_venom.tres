@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_saurien_venom"
+npc_name = "Le chasseur Krissk"
+npc_portrait = "res://assets/images/guild_npcs/saurien_venom.png"
+title = "Du venin pour la saison des crues"
+summary = "Krissk récolte le venin de ses cousins pour survivre à la saison des crues. Il demande une garde, le temps que le poison distille."
+dialogue_id = "dlg_guild_q_saurienvenom"
+reward_tech_points = 2
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "time"
+objective_id = ""
+objective_amount = 90.0

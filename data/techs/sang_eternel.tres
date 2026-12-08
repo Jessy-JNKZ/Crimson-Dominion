@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sang_eternel"
+display_name = "Sang Éternel"
+description = "Votre lignée maîtrise pleinement l'art de la préservation du sang : la production de toutes vos ressources s'en trouve encore accrue."
+icon_text = "⑥"
+color = Color(0.6, 0.08, 0.12, 1)
+cost = {"tech_point": 1}
+prerequisites = ["menuiserie"]
+unlocks_building = ""
+passive_type = "production_mult"
+passive_value = 0.15
+tier = 4
+branch = -2

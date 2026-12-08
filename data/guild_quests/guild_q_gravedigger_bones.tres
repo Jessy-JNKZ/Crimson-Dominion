@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_gravedigger_bones"
+npc_name = "Le fossoyeur Renfrow"
+npc_portrait = "res://assets/images/guild_npcs/gravedigger_bones.png"
+title = "Une fosse trop pleine"
+summary = "Renfrow manque de bois pour ses cercueils, et refuse d'enterrer qui que ce soit dans un simple linceul. Il paie en os — ceux-là, il n'en manque pas."
+dialogue_id = "dlg_guild_q_gravedigger"
+reward_tech_points = 1
+reward_resource = "bone_dust"
+reward_resource_amount = 35.0
+objective_type = "resource"
+objective_id = "wood"
+objective_amount = 40.0

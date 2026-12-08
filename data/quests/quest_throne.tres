@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_throne"
+title = "Le Trône Écarlate"
+summary = "Ashvael n'est encore qu'une ombre sans siège. Ouvrez l'onglet Bâtiments, rubrique Production, et placez le Trône Écarlate quelque part dans votre Empire."
+dialogue_id = "dlg_throne_reminder"
+trigger_throne_level = 1
+requires_flag = "intro_done"
+requires_flag_absent = ""

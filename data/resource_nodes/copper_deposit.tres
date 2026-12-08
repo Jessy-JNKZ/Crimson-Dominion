@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "copper_deposit"
+display_name = "Gisement de Cuivre"
+description = "Une veine de cuivre rougeoyant, plus commune que l'argent ou l'or mais toujours precieuse."
+resource_id = "copper_ore"
+color = Color(0.55, 0.3, 0.22, 1)
+icon_text = "Cu"
+size = Vector2i(2, 2)
+base_amount = 350
+gather_rate_per_servant = 3.5
+required_tech = "tech_copper_extraction"
+allowed_unit_ids = ["thrall"]
+sprite_paths = ["res://assets/images/world_map/copper_deposit_1.png", "res://assets/images/world_map/copper_deposit_2.png"]

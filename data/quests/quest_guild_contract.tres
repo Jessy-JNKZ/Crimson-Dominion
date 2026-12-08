@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_guild_contract"
+title = "Premier Contrat"
+summary = "Rendez-vous à la Guilde des Aventuriers et acceptez le contrat qui vous y attend, puis validez-le depuis le Journal des Quêtes une fois sa condition remplie."
+dialogue_id = "dlg_guild_contract_intro"
+trigger_throne_level = 1
+requires_flag = "guild_done"
+requires_flag_absent = ""

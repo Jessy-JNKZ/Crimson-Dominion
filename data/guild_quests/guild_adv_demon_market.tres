@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_demon_market"
+npc_name = "La marchande Zhevra"
+npc_portrait = "res://assets/images/guild_npcs/demon_market.png"
+title = "La vente aux enchères des cendres"
+summary = "Zhevra expose une boîte vide avec la mention « provenance garantie ». Personne n'ose demander de quoi."
+dialogue_id = "dlg_guild_advanced_guild_adv_demon_market"
+min_age = 5
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "resource", "id": "coal", "amount": 65 }, { "type": "resource", "id": "obsidian", "amount": 8 }])
+dialogue_intro = "Zhevra expose une boîte vide avec la mention « provenance garantie ». Personne n'ose demander de quoi."
+dialogue_offer = "Livrez du charbon et de l'obsidienne. Le lot suivant sera peut-être réellement visible."
+dialogue_reward = "Vous avez tenu parole. La vente aux enchères des cendres restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

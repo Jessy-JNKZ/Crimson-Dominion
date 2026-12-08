@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_dwarf_debt"
+npc_name = "Le comptable Hodrig"
+npc_portrait = "res://assets/images/guild_npcs/dwarf_debt.png"
+title = "La décimale de trop"
+summary = "Hodrig assure qu'une dette de zéro pièce porte encore intérêt. Le registre le confirme, malheureusement."
+dialogue_id = "dlg_guild_advanced_guild_adv_dwarf_debt"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "resource", "id": "iron", "amount": 70 }, { "type": "resource", "id": "copper_ore", "amount": 35 }])
+dialogue_intro = "Hodrig assure qu'une dette de zéro pièce porte encore intérêt. Le registre le confirme, malheureusement."
+dialogue_offer = "Apportez du fer et du cuivre. Je recalculerai l'intérêt avec des nombres qui existent."
+dialogue_reward = "Vous avez tenu parole. La décimale de trop restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

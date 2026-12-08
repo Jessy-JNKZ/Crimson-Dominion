@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_void_wraith_whisper"
+npc_name = "Un murmure sans corps"
+npc_portrait = "res://assets/images/guild_npcs/void_wraith_whisper.png"
+title = "Une voix au-delà de l'obsidienne"
+summary = "Le murmure sans corps demande une chambre sans portes. Même lui ne sait pas comment y entrer."
+dialogue_id = "dlg_guild_advanced_guild_adv_void_wraith_whisper"
+min_age = 5
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "unit", "id": "void_wraith", "amount": 1 }, { "type": "resource", "id": "obsidian", "amount": 10 }])
+dialogue_intro = "Le murmure sans corps demande une chambre sans portes. Même lui ne sait pas comment y entrer."
+dialogue_offer = "Apportez un Spectre du Vide et de l'obsidienne. Je ne promets pas qu'il restera dans la chambre."
+dialogue_reward = "Vous avez tenu parole. Une voix au-delà de l'obsidienne restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

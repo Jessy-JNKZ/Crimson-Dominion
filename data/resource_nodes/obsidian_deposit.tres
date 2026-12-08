@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "obsidian_deposit"
+display_name = "Gisement d'Obsidienne"
+description = "Des cristaux d'obsidienne violette, tranchants et exotiques."
+resource_id = "obsidian"
+color = Color(0.42, 0.28, 0.55, 1)
+icon_text = "Ob"
+size = Vector2i(2, 2)
+base_amount = 120
+gather_rate_per_servant = 1.5
+required_tech = "tech_obsidian_working"
+allowed_unit_ids = ["silver_reaper", "gold_warden"]
+sprite_paths = ["res://assets/images/world_map/obsidian_deposit_1.png", "res://assets/images/world_map/obsidian_deposit_2.png"]

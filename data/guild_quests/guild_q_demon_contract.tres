@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_demon_contract"
+npc_name = "L'émissaire Vorrhak"
+npc_portrait = "res://assets/images/guild_npcs/demon_contract.png"
+title = "Un contrat aux clauses particulières"
+summary = "Vorrhak propose un accord. Les termes sont écrits en une langue qui saigne légèrement quand on la lit."
+dialogue_id = "dlg_guild_q_demon"
+reward_tech_points = 3
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0

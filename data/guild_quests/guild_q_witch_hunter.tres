@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_witch_hunter"
+npc_name = "L'inquisiteur Aldous"
+npc_portrait = "res://assets/images/guild_npcs/witch_hunter.png"
+title = "Une proie qui lui a échappé"
+summary = "Aldous traquait une sorcière jusqu'à la lisière de vos terres, où elle a disparu. Il refuse d'admettre qu'il a besoin d'aide — surtout la vôtre."
+dialogue_id = "dlg_guild_q_witchhunter"
+reward_tech_points = 2
+reward_resource = "coal"
+reward_resource_amount = 30.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 2.0

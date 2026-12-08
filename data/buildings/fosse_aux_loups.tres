@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fosse_aux_loups"
+display_name = "Fosse aux Loups"
+description = "Une fosse où la malédiction lupine est transmise à des serviteurs volontaires, engendrant des Loups-Garous."
+size = Vector2i(4, 5)
+color = Color(0.24, 0.2, 0.16, 1)
+icon_text = "F"
+sprite_path = "res://assets/images/buildings/fosse_aux_loups.png"
+category = "Militaire"
+unlock_tech = "meute_de_guerre"
+evolution_affinity = "war"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"brick": 150,
+"plank": 200
+}, {
+"brick": 300,
+"plank": 400
+}])
+level_build_seconds = Array[float]([105.0, 175.0])
+level_hp = Array[int]([220, 340])
+level_housing_bonus = Array[int]([8, 14])

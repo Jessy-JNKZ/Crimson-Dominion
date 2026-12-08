@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_dread_progenitor_offering"
+npc_name = "Le Progéniteur Redouté"
+npc_portrait = "res://assets/images/guild_npcs/dread_progenitor_offering.png"
+title = "Le berceau interdit"
+summary = "Le Progéniteur Redouté appelle « berceau » un sarcophage qui gronde."
+dialogue_id = "dlg_guild_advanced_guild_adv_dread_progenitor_offering"
+min_age = 5
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "unit", "id": "dread_progenitor", "amount": 1 }, { "type": "victory", "race": "mort_vivant", "min_level": 3, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Le Progéniteur Redouté appelle « berceau » un sarcophage qui gronde."
+dialogue_offer = "Trouvez un Progéniteur pour la garde et remportez une victoire sur un camp de niveau trois. Ne bercez rien."
+dialogue_reward = "Vous avez tenu parole. Le berceau interdit restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

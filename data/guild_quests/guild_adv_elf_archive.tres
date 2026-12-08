@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_elf_archive"
+npc_name = "Archiviste Sylwen"
+npc_portrait = "res://assets/images/guild_npcs/elf_archive.png"
+title = "Le livre qui efface ses lecteurs"
+summary = "Sylwen a trouvé un registre dont chaque page oublie le nom de celui qui la tourne."
+dialogue_id = "dlg_guild_advanced_guild_adv_elf_archive"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "unit", "id": "thrall_ascendant", "amount": 1 }, { "type": "resource", "id": "blood_elf", "amount": 5 }])
+dialogue_intro = "Sylwen a trouvé un registre dont chaque page oublie le nom de celui qui la tourne."
+dialogue_offer = "Confiez-moi un Thrall Ascendant et du sang d'Elfe. Je garderai leurs noms ailleurs, par prudence."
+dialogue_reward = "Vous avez tenu parole. Le livre qui efface ses lecteurs restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

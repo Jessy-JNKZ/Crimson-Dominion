@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_crypt"
+title = "La Crypte des Thralls"
+summary = "Ouvrez l'onglet Bâtiments, rubrique Militaire, et érigez une Crypte des Thralls : c'est là que vos serviteurs seront exhumés."
+dialogue_id = "dlg_crypt_intro"
+trigger_throne_level = 1
+requires_flag = "sanctuary_done"
+requires_flag_absent = ""

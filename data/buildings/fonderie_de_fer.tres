@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fonderie_de_fer"
+display_name = "Fonderie de Fer"
+description = "Fond le minerai directement dans l'Empire, sans dépendre des gisements de la Carte du monde. Fruit de l'Âge de l'Outil."
+size = Vector2i(4, 3)
+color = Color(0.42, 0.42, 0.46, 1)
+icon_text = "F"
+sprite_path = "res://assets/images/buildings/fonderie_de_ferlv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/fonderie_de_ferlv1.png", "res://assets/images/buildings/fonderie_de_ferlv2.png"])
+unlock_tech = "metallurgie_precoce"
+produces_resource = "iron"
+manual_production = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"brick": 150,
+"plank": 200
+}, {
+"brick": 320,
+"plank": 400
+}])
+level_build_seconds = Array[float]([110.0, 210.0])
+level_hp = Array[int]([200, 290])
+level_production_per_min = Array[float]([25.0, 45.0])

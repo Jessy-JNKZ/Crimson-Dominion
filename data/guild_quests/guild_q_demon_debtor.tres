@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_demon_debtor"
+npc_name = "Le collecteur Nazrith"
+npc_portrait = "res://assets/images/guild_npcs/demon_debtor.png"
+title = "Une créance à honorer"
+summary = "Un pacte signé par votre prédécesseur arrive à échéance. Nazrith ne veut pas de votre âme — juste la part convenue, rien de plus."
+dialogue_id = "dlg_guild_q_demondebtor"
+reward_tech_points = 4
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "blood_demon"
+objective_amount = 3.0

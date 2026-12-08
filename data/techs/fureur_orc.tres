@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fureur_orc"
+display_name = "Fureur Orc"
+description = "Une rage de bataille orcs infuse vos troupes déployées, augmentant les dégâts qu'elles infligent lors des assauts."
+icon_text = "⑨"
+color = Color(0.36, 0.5, 0.2, 1)
+cost = {"tech_point": 1}
+prerequisites = ["forge_dairain"]
+unlocks_building = ""
+passive_type = "troop_damage_mult"
+passive_value = 0.2
+tier = 4
+branch = 2

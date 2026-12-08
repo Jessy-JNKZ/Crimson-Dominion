@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bastion_de_fer"
+display_name = "Fortification de Fer"
+description = "La plus redoutable de vos défenses, hérissée de fer noirci. Une garnison de serviteurs la défend."
+size = Vector2i(3, 3)
+color = Color(0.4, 0.4, 0.44, 1)
+icon_text = "K"
+sprite_path = "res://assets/images/buildings/bastion_de_fer.png"
+category = "Défense"
+unlock_tech = "fortification_de_fer"
+is_defense = true
+max_servants = 5
+level_costs = Array[Dictionary]([{
+"blood": 350,
+"bone_dust": 165,
+"iron": 150
+}])
+level_build_seconds = Array[float]([105.0])
+level_hp = Array[int]([600])
+level_damage = Array[int]([70])
+level_range = Array[float]([170.0])
+level_attack_interval = Array[float]([0.6])

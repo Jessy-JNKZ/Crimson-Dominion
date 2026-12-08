@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_silver_reaper_contract"
+npc_name = "La faucheuse d'argent Nyx"
+npc_portrait = "res://assets/images/guild_npcs/silver_reaper_contract.png"
+title = "Un contrat entre chasseurs"
+summary = "Nyx traque des proies depuis plus longtemps que la lignée du vampire n'existe. Elle veut une preuve que ce Dominion mérite un accord de chasse."
+dialogue_id = "dlg_guild_q_silverreaper"
+reward_tech_points = 4
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "tech_silver_ward"
+objective_amount = 0.0
+min_age = 4

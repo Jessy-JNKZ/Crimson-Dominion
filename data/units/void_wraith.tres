@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "void_wraith"
+display_name = "Spectre du Vide"
+description = "Une invocation taillée dans l'Obsidienne, mi-ombre mi-lame — frappe vite et fort, mais sa forme presque immatérielle encaisse mal les coups."
+color = Color(0.42, 0.28, 0.55, 1)
+icon_text = "V"
+cost_blood = 950
+cost_bone_dust = 350
+train_seconds = 70.0
+housing_space = 3
+hp = 200
+damage = 62
+defense = 12
+attack_interval = 0.7
+move_speed = 95.0
+attack_range = 60.0
+is_flying = true
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "tech_obsidian_working"
+unit_class = "Distance"
+trained_by = "summoning_ritual"
+summon_resource_id = "obsidian"
+summon_resource_amount = 30

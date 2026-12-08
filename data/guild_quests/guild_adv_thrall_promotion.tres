@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_thrall_promotion"
+npc_name = "Un thrall ambitieux"
+npc_portrait = "res://assets/images/guild_npcs/thrall_promotion.png"
+title = "Le candidat au titre de Seigneur"
+summary = "Le Thrall ambitieux s'est déjà fabriqué une couronne en bois. Elle ne tient pas sur son crâne."
+dialogue_id = "dlg_guild_advanced_guild_adv_thrall_promotion"
+min_age = 3
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "unit", "id": "thrall_lord", "amount": 1 }, { "type": "resource", "id": "steel", "amount": 25 }])
+dialogue_intro = "Le Thrall ambitieux s'est déjà fabriqué une couronne en bois. Elle ne tient pas sur son crâne."
+dialogue_offer = "Présentez un Seigneur Thrall et de l'acier. Je jugerai s'il mérite mieux que cette couronne."
+dialogue_reward = "Vous avez tenu parole. Le candidat au titre de Seigneur restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

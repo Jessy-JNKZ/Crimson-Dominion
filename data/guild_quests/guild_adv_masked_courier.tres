@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_masked_courier"
+npc_name = "Un courrier masqué"
+npc_portrait = "res://assets/images/guild_npcs/masked_courier.png"
+title = "Un destinataire sans visage"
+summary = "Le courrier masqué vous tend une enveloppe dont l'adresse change quand on la lit."
+dialogue_id = "dlg_guild_advanced_guild_adv_masked_courier"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "victory", "race": "human", "min_level": 2, "amount": 1, "max_losses": 2, "commanded": true }, { "type": "unit", "id": "thrall", "amount": 2 }])
+dialogue_intro = "Le courrier masqué vous tend une enveloppe dont l'adresse change quand on la lit."
+dialogue_offer = "Remportez une victoire sous votre propre commandement contre un camp humain et apportez une escorte de Thralls."
+dialogue_reward = "Vous avez tenu parole. Un destinataire sans visage restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

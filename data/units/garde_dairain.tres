@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "garde_dairain"
+display_name = "Garde d'Airain"
+description = "Guerrier lié au bronze sacré par les Rites d'Airain — plus robuste et plus mordant qu'un Thrall."
+color = Color(0.55, 0.4, 0.2, 1)
+icon_text = "D"
+cost_blood = 70
+cost_bone_dust = 40
+train_seconds = 16.0
+housing_space = 2
+hp = 130
+damage = 22
+defense = 12
+attack_interval = 0.9
+move_speed = 48.0
+attack_range = 16.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "forge_dairain"
+unit_class = "Lourde"
+trained_by = "sanctuaire_de_bronze"
+cost_blood_special_id = "blood_orc"
+cost_blood_special_amount = 1

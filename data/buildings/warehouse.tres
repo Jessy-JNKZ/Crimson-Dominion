@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "warehouse"
+display_name = "Entrepôt"
+description = "Silos et hangars fortifiés où vous stockez tous les matériaux ramenés par vos convois (hors Sang et Os, voir Ossuaire/Coffre-Fort Osseux)."
+size = Vector2i(4, 4)
+color = Color(0.4, 0.32, 0.22, 1)
+icon_text = "E"
+sprite_path = "res://assets/images/buildings/warehouselv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/warehouselv1.png", "res://assets/images/buildings/warehouselv2.png", "res://assets/images/buildings/warehouselv3.png"])
+evolution_affinity = "growth"
+is_storage = true
+storage_resources = Array[String](["wood", "stone", "iron", "coal", "plank", "brick", "steel", "copper_ore", "silver_ore", "gold_ore", "mithril", "obsidian", "adamantine", "stone_block", "reinforced_wood", "copper_ingot", "refined_steel", "gold_ingot"])
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 150,
+"bone_dust": 50
+}, {
+"blood": 450,
+"bone_dust": 180
+}, {
+"blood": 950,
+"bone_dust": 420
+}])
+level_build_seconds = Array[float]([15.0, 25.0, 40.0])
+level_hp = Array[int]([130, 190, 270])
+level_storage_bonus = Array[int]([250, 500, 900])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_defense_hp"
+display_name = "Ossature Renforcée"
+description = "Vos bâtiments de défense sont bâtis sur une ossature plus dense : +20% de points de vie."
+icon_text = "🛡"
+color = Color(0.5, 0.45, 0.3, 1)
+cost = {"tech_point": 1}
+prerequisites = ["charognards_de_guerre"]
+unlocks_building = ""
+passive_type = "defense_hp_mult"
+passive_value = 0.2
+tier = 5
+branch = 4
+locked_preview = false

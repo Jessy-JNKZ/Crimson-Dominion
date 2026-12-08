@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_nain_toll"
+npc_name = "Le péager Bromgar"
+npc_portrait = "res://assets/images/guild_npcs/nain_toll.png"
+title = "Péage pour les revenants"
+summary = "Bromgar facture le passage aux vivants. Les morts prétendent avoir déjà payé à l'aller."
+dialogue_id = "dlg_guild_advanced_guild_adv_nain_toll"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "resource", "id": "iron", "amount": 65 }, { "type": "victory", "race": "mort_vivant", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Bromgar facture le passage aux vivants. Les morts prétendent avoir déjà payé à l'aller."
+dialogue_offer = "Remettez du fer et débarrassez le gué d'un camp de morts-vivants. Je vous ferai un reçu lisible."
+dialogue_reward = "Vous avez tenu parole. Péage pour les revenants restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

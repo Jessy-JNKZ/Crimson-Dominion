@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "antre_des_lamentations"
+display_name = "Antre des Lamentations"
+description = "Une crypte résonnant de plaintes sans fin, où naissent les Banshees."
+size = Vector2i(3, 3)
+color = Color(0.3, 0.32, 0.34, 1)
+icon_text = "A"
+sprite_path = "res://assets/images/buildings/antre_des_lamentations.png"
+category = "Militaire"
+unlock_tech = "rites_de_lamentation"
+evolution_affinity = "war"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"stone": 200,
+"wood": 250
+}, {
+"stone": 400,
+"wood": 500
+}])
+level_build_seconds = Array[float]([50.0, 100.0])
+level_hp = Array[int]([200, 300])
+level_housing_bonus = Array[int]([8, 14])

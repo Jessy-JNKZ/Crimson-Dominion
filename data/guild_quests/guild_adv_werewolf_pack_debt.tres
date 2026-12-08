@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_werewolf_pack_debt"
+npc_name = "La louve Mareva"
+npc_portrait = "res://assets/images/guild_npcs/werewolf_pack_debt.png"
+title = "Une dette de meute"
+summary = "Mareva a prêté un hurlement à une autre meute. Ils refusent de le rendre."
+dialogue_id = "dlg_guild_advanced_guild_adv_werewolf_pack_debt"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "resource", "id": "blood_werewolf", "amount": 5 }, { "type": "victory", "race": "loup_garou", "min_level": 3, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Mareva a prêté un hurlement à une autre meute. Ils refusent de le rendre."
+dialogue_offer = "Rapportez du sang de loup-garou et défiez leur camp de niveau trois. Je reconnaîtrai mon hurlement."
+dialogue_reward = "Vous avez tenu parole. Une dette de meute restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_witch_ingredients"
+npc_name = "La sorcière Morgweth"
+npc_portrait = "res://assets/images/guild_npcs/witch_ingredients.png"
+title = "La recette qui change au matin"
+summary = "Morgweth a écrit une potion qui modifie sa liste d'ingrédients chaque nuit. Elle soupçonne la marmite."
+dialogue_id = "dlg_guild_advanced_guild_adv_witch_ingredients"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "tech", "id": "rites_de_sang", "amount": 1 }, { "type": "resource", "id": "blood_witch", "amount": 4 }])
+dialogue_intro = "Morgweth a écrit une potion qui modifie sa liste d'ingrédients chaque nuit. Elle soupçonne la marmite."
+dialogue_offer = "Recherchez les rites de sang et apportez du sang de sorcière. Je surveillerai la recette jusqu'à l'aube."
+dialogue_reward = "Vous avez tenu parole. La recette qui change au matin restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

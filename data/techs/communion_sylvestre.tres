@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "communion_sylvestre"
+display_name = "Communion Sylvestre"
+description = "Une communion plus profonde avec la grâce elfique amplifie encore l'efficacité de vos serviteurs évolués par le Sang d'Elfe."
+icon_text = "⑭"
+color = Color(0.16, 0.4, 0.34, 1)
+cost = {"tech_point": 1}
+prerequisites = ["sylve_benie"]
+unlocks_building = ""
+passive_type = "evolution_growth"
+passive_value = 0.15
+tier = 2
+branch = -2

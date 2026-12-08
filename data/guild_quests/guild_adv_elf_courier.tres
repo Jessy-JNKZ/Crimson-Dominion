@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_elf_courier"
+npc_name = "La messagère Fenwyn"
+npc_portrait = "res://assets/images/guild_npcs/elf_courier.png"
+title = "Un message à travers les lignes"
+summary = "Fenwyn refuse de remettre une lettre avant que son destinataire ait survécu à une embuscade."
+dialogue_id = "dlg_guild_advanced_guild_adv_elf_courier"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "victory", "race": "orc", "min_level": 2, "amount": 1, "max_losses": 2 }, { "type": "resource", "id": "wood", "amount": 85 }])
+dialogue_intro = "Fenwyn refuse de remettre une lettre avant que son destinataire ait survécu à une embuscade."
+dialogue_offer = "Vainquez un camp orc de niveau deux et fournissez du bois pour réparer mon relais. La lettre attendra."
+dialogue_reward = "Vous avez tenu parole. Un message à travers les lignes restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

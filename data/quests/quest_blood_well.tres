@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_blood_well"
+title = "Le Puits de Sang"
+summary = "Ouvrez l'onglet Bâtiments, rubrique Production, et érigez un Puits de Sang : il vous alimentera en Sang de façon continue."
+dialogue_id = "dlg_blood_well_intro"
+trigger_throne_level = 1
+requires_flag = "throne_placed_done"
+requires_flag_absent = ""

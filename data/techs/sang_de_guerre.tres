@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sang_de_guerre"
+display_name = "Sang de Guerre"
+description = "La fureur belliqueuse des orcs, une fois maîtrisée, décuple l'efficacité de vos serviteurs évolués par le Sang d'Orc."
+icon_text = "④"
+color = Color(0.35, 0.45, 0.2, 1)
+cost = {"tech_point": 1}
+prerequisites = ["rites_de_lamentation"]
+unlocks_building = ""
+passive_type = "evolution_war"
+passive_value = 0.2
+tier = 2
+branch = 2

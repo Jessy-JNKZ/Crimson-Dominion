@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_witch_familiar"
+npc_name = "La sorcière Ilvana"
+npc_portrait = "res://assets/images/guild_npcs/witch_familiar.png"
+title = "Le familier qui recrute"
+summary = "Ilvana cherche un familier. Trois candidats ont tenté de l'engager, elle, à leur service."
+dialogue_id = "dlg_guild_advanced_guild_adv_witch_familiar"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "resource", "id": "blood_witch", "amount": 5 }, { "type": "victory", "race": "sorciere", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Ilvana cherche un familier. Trois candidats ont tenté de l'engager, elle, à leur service."
+dialogue_offer = "Apportez du sang de sorcière et gagnez contre leur camp. Je choisirai ensuite qui commande qui."
+dialogue_reward = "Vous avez tenu parole. Le familier qui recrute restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

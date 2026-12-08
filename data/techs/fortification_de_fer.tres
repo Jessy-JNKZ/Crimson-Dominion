@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fortification_de_fer"
+display_name = "Fortification de Fer"
+description = "Des remparts hérissés de fer : la Fortification de Fer peut désormais être bâtie, la plus puissante de vos défenses."
+icon_text = "③"
+color = Color(0.45, 0.45, 0.48, 1)
+cost = {"tech_point": 4}
+prerequisites = ["charognards_de_guerre"]
+unlocks_building = "bastion_de_fer"
+passive_type = ""
+passive_value = 0.0
+tier = 7
+branch = 3
+locked_preview = false

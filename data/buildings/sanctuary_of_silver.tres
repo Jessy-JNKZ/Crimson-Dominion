@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sanctuary_of_silver"
+display_name = "Sanctuaire d'Argent"
+description = "Là où le Rite de Sauve-Argent est administré aux serviteurs volontaires, engendrant des Faucheurs d'Argent."
+size = Vector2i(3, 4)
+color = Color(0.34, 0.34, 0.38, 1)
+icon_text = "S"
+sprite_path = "res://assets/images/buildings/sanctuary_of_silverlv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/sanctuary_of_silverlv1.png", "res://assets/images/buildings/sanctuary_of_silverlv2.png"])
+category = "Militaire"
+unlock_tech = "tech_silver_ward"
+trains_units = true
+max_servants = 4
+is_unique = true
+level_costs = Array[Dictionary]([{
+"refined_steel": 30,
+"stone_block": 40
+}, {
+"refined_steel": 60,
+"stone_block": 80
+}])
+level_build_seconds = Array[float]([140.0, 210.0])
+level_hp = Array[int]([280, 400])
+level_housing_bonus = Array[int]([4, 8])

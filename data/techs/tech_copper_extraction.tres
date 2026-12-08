@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_copper_extraction"
+display_name = "Extraction du Cuivre"
+description = "Enseigne à vos Thralls à repérer et travailler le minerai de cuivre — les gisements de Cuivre de la Carte du monde leur restaient jusqu'ici fermés."
+icon_text = "Cu"
+color = Color(0.55, 0.3, 0.22, 1)
+cost = {"tech_point": 2}
+prerequisites = ["menuiserie"]
+unlocks_building = ""
+passive_type = ""
+passive_value = 0.0
+tier = 4
+branch = -1
+bg_resource_id = "copper_ore"

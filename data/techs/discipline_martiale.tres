@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "discipline_martiale"
+display_name = "Discipline Martiale"
+description = "Vos thralls apprennent la discipline des camps de guerre orcs. Vous pouvez ériger une Arène des Thralls pour loger et entraîner plus de troupes."
+icon_text = "⑧"
+color = Color(0.32, 0.42, 0.2, 1)
+cost = {"tech_point": 1}
+prerequisites = []
+unlocks_building = "thrall_arena"
+passive_type = ""
+passive_value = 0.0
+tier = 0
+branch = 1

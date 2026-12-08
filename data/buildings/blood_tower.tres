@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "blood_tower"
+display_name = "Charognards de Guerre"
+description = "Une volée de charognards dressés au combat. Une garnison de serviteurs les lance sur les assaillants."
+size = Vector2i(3, 3)
+color = Color(0.55, 0.06, 0.1, 1)
+icon_text = "T"
+sprite_path = "res://assets/images/buildings/blood_tower.png"
+category = "Défense"
+unlock_tech = "charognards_de_guerre"
+is_defense = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"blood": 250,
+"bone_dust": 120
+}])
+level_build_seconds = Array[float]([65.0])
+level_hp = Array[int]([420])
+level_damage = Array[int]([45])
+level_range = Array[float]([150.0])
+level_attack_interval = Array[float]([0.7])

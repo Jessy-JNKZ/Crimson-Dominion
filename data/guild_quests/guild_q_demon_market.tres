@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_demon_market"
+npc_name = "La marchande Zhevra"
+npc_portrait = "res://assets/images/guild_npcs/demon_market.png"
+title = "Un marché aux enchères très particulier"
+summary = "Zhevra organise une vente aux enchères où l'on ne paie ni en or ni en argent. Le charbon, en revanche, y a une valeur qui pourrait surprendre."
+dialogue_id = "dlg_guild_q_demonmarket"
+reward_tech_points = 2
+reward_resource = "iron"
+reward_resource_amount = 25.0
+objective_type = "resource"
+objective_id = "coal"
+objective_amount = 35.0

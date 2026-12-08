@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_orc_tribute"
+npc_name = "Chef de guerre Gorrath"
+npc_portrait = "res://assets/images/guild_npcs/orc_tribute.png"
+title = "Un tribut de sang"
+summary = "Gorrath propose une trêve armée : votre silence sur son prochain raid, contre une part du butin."
+dialogue_id = "dlg_guild_q_orc"
+reward_tech_points = 2
+reward_resource = "blood_orc"
+reward_resource_amount = 4.0
+objective_type = "resource"
+objective_id = "blood"
+objective_amount = 100.0

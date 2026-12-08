@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_defense_damage"
+display_name = "Pointes Empoisonnées"
+description = "Vos serviteurs postés en défense enduisent leurs traits de poisons vampiriques : +15% de dégâts pour tous vos bâtiments de défense."
+icon_text = "☠"
+color = Color(0.35, 0.5, 0.25, 1)
+cost = {"tech_point": 1}
+prerequisites = ["tech_fleche_ossements"]
+unlocks_building = ""
+passive_type = "defense_damage_mult"
+passive_value = 0.15
+tier = 2
+branch = 4
+locked_preview = false

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_werewolf_pack_debt"
+npc_name = "La louve Mareva"
+npc_portrait = "res://assets/images/guild_npcs/werewolf_pack_debt.png"
+title = "Une meute affamée"
+summary = "Sa meute a perdu son territoire de chasse. Mareva propose une alliance : du sang contre du bétail, avant que la faim ne rende sa meute incontrôlable."
+dialogue_id = "dlg_guild_q_werewolfpack"
+reward_tech_points = 2
+reward_resource = "blood_werewolf"
+reward_resource_amount = 4.0
+objective_type = "resource"
+objective_id = "blood"
+objective_amount = 70.0

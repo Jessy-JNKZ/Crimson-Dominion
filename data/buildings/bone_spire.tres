@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bone_spire"
+display_name = "Flèche d'Ossements"
+description = "Tour hérissée d'os. Une garnison de serviteurs y décoche des traits sur les assaillants."
+color = Color(0.7, 0.7, 0.75, 1)
+icon_text = "S"
+sprite_path = "res://assets/images/buildings/bone_spirelv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/bone_spirelv1.png", "res://assets/images/buildings/bone_spirelv2.png"])
+category = "Défense"
+unlock_tech = "tech_fleche_ossements"
+is_defense = true
+max_servants = 3
+level_costs = Array[Dictionary]([{
+"blood": 200,
+"bone_dust": 150
+}, {
+"blood": 500,
+"bone_dust": 350
+}])
+level_build_seconds = Array[float]([30.0, 50.0])
+level_hp = Array[int]([200, 300])
+level_damage = Array[int]([20, 30])
+level_range = Array[float]([100.0, 120.0])
+level_attack_interval = Array[float]([1.0, 1.0])

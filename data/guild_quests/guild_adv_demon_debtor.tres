@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_demon_debtor"
+npc_name = "Le collecteur Nazrith"
+npc_portrait = "res://assets/images/guild_npcs/demon_debtor.png"
+title = "Le débiteur qui a vendu sa dette"
+summary = "Nazrith a découvert qu'un débiteur a revendu sa propre dette à trois autres démons."
+dialogue_id = "dlg_guild_advanced_guild_adv_demon_debtor"
+min_age = 4
+reward_tech_points = 6
+requirements = Array[Dictionary]([{ "type": "resource", "id": "gold_ore", "amount": 12 }, { "type": "victory", "race": "demon", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Nazrith a découvert qu'un débiteur a revendu sa propre dette à trois autres démons."
+dialogue_offer = "Rassemblez de l'or et triomphez d'un camp démoniaque. Je réglerai la comptabilité après le carnage."
+dialogue_reward = "Vous avez tenu parole. Le débiteur qui a vendu sa dette restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

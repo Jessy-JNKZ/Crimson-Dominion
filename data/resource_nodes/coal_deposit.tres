@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ResourceNodeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/resource_node_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "coal_deposit"
+display_name = "Gisement de Charbon"
+description = "Une veine de charbon noir affleurant à la surface, indispensable pour forger l'acier."
+resource_id = "coal"
+color = Color(0.16, 0.15, 0.16, 1)
+icon_text = "C"
+size = Vector2i(2, 2)
+base_amount = 450
+gather_rate_per_servant = 5.0
+allowed_unit_ids = ["thrall"]
+sprite_paths = ["res://assets/images/world_map/coal_deposit_1.png", "res://assets/images/world_map/coal_deposit_2.png"]

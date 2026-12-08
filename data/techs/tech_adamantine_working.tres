@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tech_adamantine_working"
+display_name = "Ouvraison de l'Adamantine"
+description = "Perce le secret de l'adamantine écarlate, le plus rare et le plus indestructible de tous les matériaux — ouvre l'accès à ses gisements, et à l'un des trois matériaux d'invocation ultimes."
+icon_text = "Ad"
+color = Color(0.6, 0.15, 0.18, 1)
+cost = {"tech_point": 2}
+prerequisites = ["tech_gold_ward"]
+unlocks_building = ""
+passive_type = ""
+passive_value = 0.0
+tier = 9
+branch = -3
+bg_resource_id = "adamantine"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_nightwing_scout"
+npc_name = "L'éclaireuse ailée Skara"
+npc_portrait = "res://assets/images/guild_npcs/nightwing_scout.png"
+title = "Le ciel est occupé"
+summary = "Skara a repéré des feux ennemis depuis les nuages. Un corbeau exige désormais un droit de passage."
+dialogue_id = "dlg_guild_advanced_guild_adv_nightwing_scout"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "unit", "id": "nightwing", "amount": 1 }, { "type": "victory", "race": "elf", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Skara a repéré des feux ennemis depuis les nuages. Un corbeau exige désormais un droit de passage."
+dialogue_offer = "Envoyez une Aile de Nuit et vainquez un camp elfe de niveau deux. Je négocierai avec le corbeau."
+dialogue_reward = "Vous avez tenu parole. Le ciel est occupé restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

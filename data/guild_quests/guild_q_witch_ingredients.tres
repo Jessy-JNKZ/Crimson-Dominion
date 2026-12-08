@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_witch_ingredients"
+npc_name = "La sorcière Morgweth"
+npc_portrait = "res://assets/images/guild_npcs/witch_ingredients.png"
+title = "Ingrédients étranges"
+summary = "Morgweth a besoin d'une chose qu'elle refuse de nommer à voix haute. Elle jure que ce n'est « presque » pas illégal."
+dialogue_id = "dlg_guild_q_witch"
+reward_tech_points = 1
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "rites_de_sang"
+objective_amount = 0.0
+min_age = 1

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_rat_infestation"
+npc_name = "Aldric, fermier de Valombre"
+npc_portrait = "res://assets/images/guild_npcs/rat_infestation.png"
+title = "Le roi des rats de Valombre"
+summary = "Aldric a vu un rat porter une minuscule couronne. Depuis, ses récoltes paient l'impôt."
+dialogue_id = "dlg_guild_advanced_guild_adv_rat_infestation"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "unit", "id": "thrall", "amount": 2 }, { "type": "victory", "race": "mort_vivant", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Aldric a vu un rat porter une minuscule couronne. Depuis, ses récoltes paient l'impôt."
+dialogue_offer = "Amenez deux Thralls et chassez les morts-vivants du moulin. Je négocierai avec le roi après."
+dialogue_reward = "Vous avez tenu parole. Le roi des rats de Valombre restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

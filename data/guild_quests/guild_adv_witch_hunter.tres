@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_witch_hunter"
+npc_name = "L'inquisiteur Aldous"
+npc_portrait = "res://assets/images/guild_npcs/witch_hunter.png"
+title = "La preuve que personne ne veut voir"
+summary = "Aldous possède un dossier sur les sorcières. Ses pages tournent seules vers les noms des juges."
+dialogue_id = "dlg_guild_advanced_guild_adv_witch_hunter"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "victory", "race": "sorciere", "min_level": 2, "amount": 1, "max_losses": 2, "commanded": true }, { "type": "resource", "id": "stone", "amount": 95 }])
+dialogue_intro = "Aldous possède un dossier sur les sorcières. Ses pages tournent seules vers les noms des juges."
+dialogue_offer = "Vainquez un camp de sorcières sous votre commandement avec deux pertes au plus. Je veux un témoin vivant."
+dialogue_reward = "Vous avez tenu parole. La preuve que personne ne veut voir restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

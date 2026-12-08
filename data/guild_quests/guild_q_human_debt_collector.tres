@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_human_debt_collector"
+npc_name = "L'usurier Ferrand"
+npc_portrait = "res://assets/images/guild_npcs/human_debt_collector.png"
+title = "Des dettes impayées"
+summary = "Ferrand prétend que la moitié du village vous doit de l'argent. Il propose de « régler ça » à votre place, contre une commission raisonnable."
+dialogue_id = "dlg_guild_q_debtcollector"
+reward_tech_points = 2
+reward_resource = "coal"
+reward_resource_amount = 25.0
+objective_type = "resource"
+objective_id = "stone"
+objective_amount = 55.0

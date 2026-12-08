@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "quest_guild"
+title = "La Guilde des Aventuriers"
+summary = "Ouvrez l'onglet Bâtiments, rubrique Production, et faites ériger la Guilde des Aventuriers : les suppliques et contrats des peuples voisins n'attendront plus qu'à sa porte."
+dialogue_id = "dlg_guild_intro"
+trigger_throne_level = 1
+requires_flag = "first_thralls_done"
+requires_flag_absent = ""

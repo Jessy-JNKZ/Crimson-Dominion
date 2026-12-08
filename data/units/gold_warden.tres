@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "gold_warden"
+display_name = "Gardien de l'Or"
+description = "Un serviteur immunisé par le Rite de Sauve-Avarice : ni l'or ni la convoitise qu'il inspire ne l'atteignent plus. Seule unité capable de travailler un gisement d'Or."
+color = Color(0.8, 0.65, 0.2, 1)
+icon_text = "G"
+cost_blood = 180
+cost_bone_dust = 90
+train_seconds = 26.0
+housing_space = 2
+hp = 190
+damage = 22
+defense = 20
+attack_interval = 1.1
+move_speed = 46.0
+attack_range = 16.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "tech_gold_ward"
+unit_class = "Lourde"
+trained_by = "vault_of_greed"

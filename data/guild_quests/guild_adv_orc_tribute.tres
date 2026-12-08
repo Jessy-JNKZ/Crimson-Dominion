@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_orc_tribute"
+npc_name = "Chef de guerre Gorrath"
+npc_portrait = "res://assets/images/guild_npcs/orc_tribute.png"
+title = "Le tribut de la dernière hache"
+summary = "Gorrath ne veut pas de pièces : il réclame une preuve que vos guerriers ont survécu au vrai combat."
+dialogue_id = "dlg_guild_advanced_guild_adv_orc_tribute"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "resource", "id": "blood_orc", "amount": 6 }, { "type": "victory", "race": "orc", "min_level": 3, "amount": 1, "max_losses": 2 }])
+dialogue_intro = "Gorrath ne veut pas de pièces : il réclame une preuve que vos guerriers ont survécu au vrai combat."
+dialogue_offer = "Apportez du sang d'Orc et battez un camp orc de niveau trois avec deux pertes au plus."
+dialogue_reward = "Vous avez tenu parole. Le tribut de la dernière hache restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

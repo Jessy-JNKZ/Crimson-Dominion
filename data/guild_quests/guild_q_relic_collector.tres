@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_relic_collector"
+npc_name = "La collectionneuse Yseult"
+npc_portrait = "res://assets/images/guild_npcs/relic_collector.png"
+title = "Une pièce pour sa collection"
+summary = "Yseult traque les reliques d'un âge oublié à travers le monde. Elle jure que votre maîtrise du mithril prouvera enfin sa théorie sur l'origine de votre lignée."
+dialogue_id = "dlg_guild_q_relic"
+reward_tech_points = 4
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "tech"
+objective_id = "tech_mithril_working"
+objective_amount = 0.0
+min_age = 5

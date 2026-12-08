@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "forge_dairain"
+display_name = "Forge d'Airain"
+description = "Coulée du bronze en grand : un Sanctuaire d'Airain peut désormais être bâti pour y enrôler des gardes d'élite."
+icon_text = "②"
+color = Color(0.55, 0.4, 0.2, 1)
+cost = {"tech_point": 3}
+prerequisites = ["rites_de_lamentation"]
+unlocks_building = "sanctuaire_de_bronze"
+passive_type = ""
+passive_value = 0.0
+tier = 3
+branch = 1

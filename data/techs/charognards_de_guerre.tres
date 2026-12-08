@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "charognards_de_guerre"
+display_name = "Charognards de Guerre"
+description = "En perfectionnant les rites de Fureur Orc, vos artisans dressent des charognards au combat, postés en hauteur sur une tour bien plus redoutable que la Flèche d'Ossements."
+icon_text = "②"
+color = Color(0.4, 0.55, 0.22, 1)
+cost = {"tech_point": 3}
+prerequisites = ["tech_fleche_ossements"]
+unlocks_building = "blood_tower"
+passive_type = ""
+passive_value = 0.0
+tier = 4
+branch = 3
+locked_preview = false

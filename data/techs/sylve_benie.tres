@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sylve_benie"
+display_name = "Sylve Bénie"
+description = "La grâce des elfes vous enseigne à faire pousser un Verger Nocturne au cœur de votre domaine, produisant du bois sans expédition."
+icon_text = "⑫"
+color = Color(0.18, 0.4, 0.32, 1)
+cost = {"tech_point": 2}
+prerequisites = ["tresorerie_souterraine"]
+unlocks_building = "night_orchard"
+passive_type = ""
+passive_value = 0.0
+tier = 1
+branch = -2

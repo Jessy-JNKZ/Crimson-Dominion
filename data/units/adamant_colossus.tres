@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "adamant_colossus"
+display_name = "Colosse d'Adamantine"
+description = "Une invocation coulée dans l'Adamantine écarlate, le matériau le plus rare de tous — un mur vivant que peu d'armes savent seulement entamer."
+color = Color(0.6, 0.15, 0.18, 1)
+icon_text = "K"
+cost_blood = 1100
+cost_bone_dust = 500
+train_seconds = 90.0
+housing_space = 5
+hp = 500
+damage = 34
+defense = 42
+attack_interval = 1.2
+move_speed = 38.0
+attack_range = 16.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "tech_adamantine_working"
+unit_class = "Lourde"
+trained_by = "summoning_ritual"
+summon_resource_id = "adamantine"
+summon_resource_amount = 30

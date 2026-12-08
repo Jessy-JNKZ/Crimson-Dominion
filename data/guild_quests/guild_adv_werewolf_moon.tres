@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_werewolf_moon"
+npc_name = "Le solitaire Kael"
+npc_portrait = "res://assets/images/guild_npcs/werewolf_moon.png"
+title = "La lune en retard"
+summary = "Kael affirme que la lune se lève avec une minute de retard depuis sa dernière chasse."
+dialogue_id = "dlg_guild_advanced_guild_adv_werewolf_moon"
+min_age = 3
+reward_tech_points = 5
+requirements = Array[Dictionary]([{ "type": "victory", "race": "loup_garou", "min_level": 2, "amount": 1, "max_losses": 3 }, { "type": "time", "amount": 150 }])
+dialogue_intro = "Kael affirme que la lune se lève avec une minute de retard depuis sa dernière chasse."
+dialogue_offer = "Vainquez un camp de loups-garous et attendez la prochaine nuit. Nous comparerons nos horloges."
+dialogue_reward = "Vous avez tenu parole. La lune en retard restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sanctuaire_de_bronze"
+display_name = "Sanctuaire d'Airain"
+description = "Un troisième lieu d'entraînement, où le bronze sacré forge des Gardes d'Airain. Fruit de l'Âge du Bronze."
+size = Vector2i(4, 4)
+color = Color(0.5, 0.38, 0.2, 1)
+icon_text = "D"
+sprite_path = "res://assets/images/buildings/sanctuaire_de_bronzelv1.png"
+level_sprite_paths = Array[String](["res://assets/images/buildings/sanctuaire_de_bronzelv1.png", "res://assets/images/buildings/sanctuaire_de_bronzelv2.png"])
+category = "Militaire"
+unlock_tech = "forge_dairain"
+evolution_affinity = "war"
+trains_units = true
+is_unique = true
+max_servants = 4
+level_costs = Array[Dictionary]([{
+"stone": 300,
+"wood": 400
+}, {
+"stone": 600,
+"wood": 800
+}])
+level_build_seconds = Array[float]([90.0, 160.0])
+level_hp = Array[int]([300, 420])
+level_housing_bonus = Array[int]([20, 36])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "nightwing"
+display_name = "Ailenoire"
+description = "Chauve-souris vampirique agile, frappe les défenses ennemies à distance. Débloquée en drainant Valombre."
+color = Color(0.25, 0.1, 0.35, 1)
+icon_text = "N"
+cost_blood = 60
+cost_bone_dust = 20
+train_seconds = 15.0
+housing_space = 2
+hp = 45
+damage = 18
+defense = 2
+attack_interval = 1.2
+move_speed = 90.0
+attack_range = 70.0
+is_flying = true
+unlock_throne_level = 1
+unlock_flag = "village_drained"
+unit_class = "Distance"
+trained_by = "beffroi_ecarlate"
+cost_blood_special_id = "blood_witch"
+cost_blood_special_amount = 2

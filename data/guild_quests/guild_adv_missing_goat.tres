@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_missing_goat"
+npc_name = "Une veuve du hameau"
+npc_portrait = "res://assets/images/guild_npcs/missing_goat.png"
+title = "La chèvre revenue avec une couronne"
+summary = "La veuve a retrouvé sa chèvre. Elle règne maintenant sur un petit campement orc."
+dialogue_id = "dlg_guild_advanced_guild_adv_missing_goat"
+min_age = 2
+reward_tech_points = 4
+requirements = Array[Dictionary]([{ "type": "victory", "race": "orc", "min_level": 2, "amount": 1, "max_losses": 1 }, { "type": "resource", "id": "wood", "amount": 80 }])
+dialogue_intro = "La veuve a retrouvé sa chèvre. Elle règne maintenant sur un petit campement orc."
+dialogue_offer = "Vainquez ses sujets sans perdre plus d'un soldat et apportez du bois pour une clôture moins politique."
+dialogue_reward = "Vous avez tenu parole. La chèvre revenue avec une couronne restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

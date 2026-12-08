@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "armure_de_bronze"
+display_name = "Armure de Bronze"
+description = "Vos troupes revêtent des plaques de bronze forgé, renforçant leurs coups au combat."
+icon_text = "①"
+color = Color(0.55, 0.4, 0.2, 1)
+cost = {"tech_point": 1}
+prerequisites = ["meute_de_guerre"]
+unlocks_building = ""
+passive_type = "troop_damage_mult"
+passive_value = 0.18
+tier = 7
+branch = 2

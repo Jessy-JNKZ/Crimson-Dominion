@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "metallurgie_precoce"
+display_name = "Métallurgie Précoce"
+description = "Les premières techniques de fonte permettent de bâtir une Fonderie de Fer dans l'Empire, sans dépendre uniquement des gisements de la Carte."
+icon_text = "②"
+color = Color(0.6, 0.5, 0.35, 1)
+cost = {"tech_point": 4}
+prerequisites = ["tailledepierre"]
+unlocks_building = "fonderie_de_fer"
+passive_type = ""
+passive_value = 0.0
+tier = 6
+branch = -1

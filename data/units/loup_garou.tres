@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/unit_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "loup_garou"
+display_name = "Loup-Garou"
+description = "Un serviteur maudit par la pleine lune, rapide et sauvage — chasse mieux en meute nombreuse de Thralls, mais son instinct de prédateur effraie les Ailenoires au point de gêner leur vol."
+color = Color(0.32, 0.28, 0.24, 1)
+icon_text = "L"
+cost_blood = 170
+cost_bone_dust = 70
+train_seconds = 18.0
+housing_space = 2
+hp = 110
+damage = 20
+defense = 8
+attack_interval = 0.8
+move_speed = 70.0
+attack_range = 14.0
+is_flying = false
+unlock_throne_level = 1
+unlock_flag = ""
+unlock_tech = "discipline_martiale"
+unit_class = "Légère"
+trained_by = "fosse_aux_loups"
+synergy_bonus_unit_ids = ["thrall"]
+synergy_bonus_mult = 0.2
+synergy_penalty_unit_ids = ["nightwing"]
+synergy_penalty_mult = 0.15
+cost_blood_special_id = "blood_werewolf"
+cost_blood_special_amount = 2

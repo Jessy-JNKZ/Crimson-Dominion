@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "catacombes_renforcees"
+display_name = "Catacombes Renforcées"
+description = "Des galeries plus profondes et mieux étayées augmentent la capacité de stockage de tous vos entrepôts."
+icon_text = "②"
+color = Color(0.4, 0.35, 0.45, 1)
+cost = {"tech_point": 1}
+prerequisites = ["jardin_eternel"]
+unlocks_building = ""
+passive_type = "storage_mult"
+passive_value = 0.15
+tier = 2
+branch = -3

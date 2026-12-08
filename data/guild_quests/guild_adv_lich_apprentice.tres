@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_lich_apprentice"
+npc_name = "L'apprenti Yorin"
+npc_portrait = "res://assets/images/guild_npcs/lich_apprentice.png"
+title = "Le grimoire qui rend les devoirs"
+summary = "Yorin a créé un livre capable de corriger ses erreurs. Il lui reproche surtout son écriture."
+dialogue_id = "dlg_guild_advanced_guild_adv_lich_apprentice"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "resource", "id": "blood", "amount": 120 }, { "type": "tech", "id": "rites_de_lamentation", "amount": 1 }])
+dialogue_intro = "Yorin a créé un livre capable de corriger ses erreurs. Il lui reproche surtout son écriture."
+dialogue_offer = "Apportez du sang et recherchez les rites de lamentation. Le grimoire promet de noter votre méthode."
+dialogue_reward = "Vous avez tenu parole. Le grimoire qui rend les devoirs restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

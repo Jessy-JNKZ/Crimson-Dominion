@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/building_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "vault_of_greed"
+display_name = "Coffre de l'Avarice"
+description = "Un trésor à ciel ouvert que seuls des serviteurs immunisés à l'avarice peuvent approcher sans y perdre la raison — engendre des Gardiens de l'Or."
+size = Vector2i(4, 3)
+color = Color(0.42, 0.34, 0.12, 1)
+icon_text = "V"
+sprite_path = "res://assets/images/buildings/vault_of_greed.png"
+category = "Militaire"
+unlock_tech = "tech_gold_ward"
+trains_units = true
+max_servants = 4
+is_unique = true
+level_costs = Array[Dictionary]([{
+"refined_steel": 25,
+"reinforced_wood": 30,
+"stone_block": 30
+}, {
+"refined_steel": 50,
+"reinforced_wood": 60,
+"stone_block": 60
+}])
+level_build_seconds = Array[float]([150.0, 225.0])
+level_hp = Array[int]([320, 450])
+level_housing_bonus = Array[int]([4, 8])

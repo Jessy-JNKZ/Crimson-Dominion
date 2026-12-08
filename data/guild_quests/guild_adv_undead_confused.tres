@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_adv_undead_confused"
+npc_name = "Un mort-vivant égaré"
+npc_portrait = "res://assets/images/guild_npcs/undead_confused.png"
+title = "Une adresse sur la pierre tombale"
+summary = "Le mort-vivant égaré reçoit encore du courrier à son ancienne tombe. Aucun facteur ne survit au trajet."
+dialogue_id = "dlg_guild_advanced_guild_adv_undead_confused"
+min_age = 1
+reward_tech_points = 3
+requirements = Array[Dictionary]([{ "type": "resource", "id": "stone", "amount": 75 }, { "type": "resource", "id": "bone_dust", "amount": 50 }, { "type": "victory", "race": "mort_vivant", "min_level": 2, "amount": 1, "max_losses": 3 }])
+dialogue_intro = "Le mort-vivant égaré reçoit encore du courrier à son ancienne tombe. Aucun facteur ne survit au trajet."
+dialogue_offer = "Donnez pierre et os, puis éliminez un camp de morts-vivants voisin. Je changerai l'adresse."
+dialogue_reward = "Vous avez tenu parole. Une adresse sur la pierre tombale restera dans les chroniques de la Guilde, même si j'en atténuerai peut-être certains détails."

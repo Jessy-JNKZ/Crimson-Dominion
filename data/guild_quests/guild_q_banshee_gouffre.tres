@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_banshee_gouffre"
+npc_name = "La pleureuse du gouffre"
+npc_portrait = "res://assets/images/guild_npcs/banshee_gouffre.png"
+title = "Un gouffre qui réclame son dû"
+summary = "Un gouffre près de vos terres avale les voyageurs égarés depuis des générations. Elle y vit depuis si longtemps qu'elle en connaît chaque écho — et chaque os."
+dialogue_id = "dlg_guild_q_bansheegouffre"
+reward_tech_points = 2
+reward_resource = ""
+reward_resource_amount = 0.0
+objective_type = "resource"
+objective_id = "bone_dust"
+objective_amount = 45.0

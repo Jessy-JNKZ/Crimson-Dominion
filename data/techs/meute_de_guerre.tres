@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TechData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/tech_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "meute_de_guerre"
+display_name = "Meute de Guerre"
+description = "Vos disciplines martiales s'étendent aux loups-garous captifs de vos terres, domptés pour combattre à vos côtés. Vous pouvez ériger une Fosse aux Loups pour les enchaîner et les entraîner."
+icon_text = "⑯"
+color = Color(0.34, 0.44, 0.22, 1)
+cost = {"tech_point": 4}
+prerequisites = ["forge_dairain", "tailledepierre"]
+unlocks_building = "fosse_aux_loups"
+passive_type = ""
+passive_value = 0.0
+tier = 6
+branch = 1

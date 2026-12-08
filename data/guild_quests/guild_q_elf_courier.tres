@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GuildQuestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/guild_quest_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "guild_q_elf_courier"
+npc_name = "La messagère Fenwyn"
+npc_portrait = "res://assets/images/guild_npcs/elf_courier.png"
+title = "Un message à porter au clair de lune"
+summary = "Fenwyn doit faire parvenir un pli à une autre clairière avant l'aube, mais la route traverse vos terres. Elle n'ose pas la prendre seule."
+dialogue_id = "dlg_guild_q_elfcourier"
+reward_tech_points = 1
+reward_resource = "wood"
+reward_resource_amount = 30.0
+objective_type = "unit"
+objective_id = "thrall"
+objective_amount = 1.0
